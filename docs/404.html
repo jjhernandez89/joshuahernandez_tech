@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 &mdash; Page Not Found | Joshua Hernandez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <style>
+    .error-page{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100vh - 60px);text-align:center;padding:3rem 1.5rem;margin-top:60px;}
+    .error-code{font-size:6rem;font-weight:800;color:var(--primary);line-height:1;opacity:.12;margin-bottom:-.5rem;}
+    .error-title{font-size:1.75rem;font-weight:700;margin:.5rem 0 .75rem;}
+    .error-desc{color:var(--text-muted);max-width:420px;margin-bottom:2rem;line-height:1.7;}
+    .error-actions{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;}
+    .btn-back{display:inline-flex;align-items:center;gap:.4rem;padding:.6rem 1.3rem;background:var(--primary);color:#fff;font-weight:700;font-size:.9rem;border-radius:8px;text-decoration:none;transition:background .15s;}
+    .btn-back:hover{background:var(--primary-dark);text-decoration:none;}
+    .btn-back-outline{display:inline-flex;align-items:center;gap:.4rem;padding:.6rem 1.3rem;background:transparent;color:var(--primary);font-weight:600;font-size:.9rem;border-radius:8px;text-decoration:none;border:1px solid var(--primary);transition:background .15s;}
+    .btn-back-outline:hover{background:var(--hover-bg);text-decoration:none;}
+  </style>
+</head>
+<body>
+<nav class="site-nav">
+  <a class="nav-brand" href="/">Joshua <span class="accent">Hernandez</span></a>
+  <div class="nav-links">
+    <a class="nav-link" href="/">Notes</a>
+    <a class="nav-link" href="/resume.html">Resume</a>
+    <a class="nav-link" href="https://www.linkedin.com/in/joshua-hernandez-95543918/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+  </div>
+</nav>
+<div class="error-page">
+  <div class="error-code">404</div>
+  <h1 class="error-title">Page Not Found</h1>
+  <p class="error-desc">This page doesn&rsquo;t exist or may have been moved. Use the search on the notes index to find what you&rsquo;re looking for.</p>
+  <div class="error-actions">
+    <a class="btn-back" href="/"><i class="fa-solid fa-house"></i> Notes Index</a>
+    <a class="btn-back-outline" href="/resume.html"><i class="fa-solid fa-user"></i> Resume</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <p>&copy; 2025 Joshua Hernandez &mdash; <a href="/">Notes</a> &middot; <a href="/resume.html">Resume</a></p>
+</footer>
+</body>
+</html>

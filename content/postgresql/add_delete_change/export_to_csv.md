@@ -1,0 +1,45 @@
+---
+title: "Export To CSV"
+author: "Joshua Hernandez"
+date: 2026-06-16T00:00:00-01:00
+description: "How to export to CSV in an SQL database."
+type: technical_note
+draft: false
+---
+
+## Create Table
+
+{{< highlight sql >}}
+-- Create table called adventurers
+CREATE TABLE adventurers (
+    -- string variable
+    name varchar(255),
+    -- integer variable
+    age int,
+    -- string variable
+    race varchar(255),
+    -- string variable
+    weapon varchar(255)
+)
+{{< /highlight >}}
+
+## Insert Rows
+
+{{< highlight sql >}}
+-- Insert into the table adventurers
+INSERT INTO adventurers (name, age, race, weapon)
+VALUES ('Fjoak Doom-Wife', 28, 'Human', 'Axe'),
+       ('Alooneric Cortte', 29, 'Elf', 'Bow'),
+       ('Piperel Ramsay', 35, 'Elf', 'Sword'),
+       ('Casimir Yardley', 14, 'Elf', 'Magic')
+{{< /highlight >}}
+
+## Export To CSV
+
+Note: Relative file paths are not allowed.
+
+{{< highlight sql >}}
+-- Export the adventurers table to that file path and 
+-- name using the comma delimiter and with column headings
+COPY adventurers TO '/Users/joshuahernandez/example_file.csv' DELIMITER ',' CSV HEADER
+{{< /highlight >}}
