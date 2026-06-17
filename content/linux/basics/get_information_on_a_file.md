@@ -1,4 +1,4 @@
----
+﻿---
 title: "Get Information On A File"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -20,7 +20,7 @@ stat sales.txt
   File: sales.txt
   Size: 0         	Blocks: 0          IO Block: 4096   regular empty file
 Device: 10302h/66306d	Inode: 9437404     Links: 1
-Access: (0664/-rw-rw-r--)  Uid: ( 1000/   chris)   Gid: ( 1000/   chris)
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/   josh)   Gid: ( 1000/   josh)
 Access: 2018-07-31 13:07:05.244384050 -0700
 Modify: 2018-07-31 13:07:05.244384050 -0700
 Change: 2018-07-31 13:07:05.244384050 -0700

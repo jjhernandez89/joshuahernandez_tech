@@ -1,4 +1,4 @@
----
+﻿---
 title: "Beautiful Soup Basic HTML Scraping"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -117,7 +117,7 @@ soup.find_all('a')[0:5]
 
     [<a class="navbar-brand" href=".">Joshua Hernandez</a>,
      <a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle" data-toggle="dropdown" href="#" role="button">About<span class="caret"></span></a>,
-     <a href="./pages/about.html">About Chris</a>,
+     <a href="./pages/about.html">About Josh</a>,
      <a href="https://github.com/joshuahernandez">GitHub</a>,
      <a href="https://twitter.com/joshuahernandez">Twitter</a>]
 
@@ -160,7 +160,7 @@ soup.find_all('a')[0:5]
 
     [<a class="navbar-brand" href=".">Joshua Hernandez</a>,
      <a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle" data-toggle="dropdown" href="#" role="button">About<span class="caret"></span></a>,
-     <a href="./pages/about.html">About Chris</a>,
+     <a href="./pages/about.html">About Josh</a>,
      <a href="https://github.com/joshuahernandez">GitHub</a>,
      <a href="https://twitter.com/joshuahernandez">Twitter</a>]
 

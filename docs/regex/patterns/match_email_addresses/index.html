@@ -125,7 +125,7 @@ MathJax.Hub.Config({
 <span class="kn">import</span> <span class="nn">re</span></code></pre></div>
 <h2 id="create-some-text">Create some text</h2>
 <div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="c1"># Create a variable containing a text string</span>
-<span class="n">text</span> <span class="o">=</span>  <span class="s1">&#39;My email is chris@hotmail.com, thanks! No, I am at bob@data.ninja.&#39;</span></code></pre></div>
+<span class="n">text</span> <span class="o">=</span>  <span class="s1">&#39;My email is josh@hotmail.com, thanks! No, I am at bob@data.ninja.&#39;</span></code></pre></div>
 <h2 id="apply-regex">Apply regex</h2>
 <div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="c1"># Find all email addresses</span>
 <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9]+&#39;</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span>
@@ -135,7 +135,7 @@ MathJax.Hub.Config({
 <span class="c1"># [a-zA-Z0-9_.+-]+ Matches a word (the username) of any length</span>
 <span class="c1"># @[a-zA-Z0-9-]+  Matches a word (the domain name) of any length</span>
 <span class="c1"># \.[a-zA-Z0-9-.]+ Matches a word (the TLD) of any length</span></code></pre></div>
-<pre><code>['chris@hotmail.com', 'bob@data.ninja']
+<pre><code>['josh@hotmail.com', 'bob@data.ninja']
 </code></pre>
 
 </div>

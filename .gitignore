@@ -17,8 +17,11 @@
 .ipynb_checkpoints
 */.ipynb_checkpoints/*
 
-# Leadership articles (not included in notes index)
+# Articles 
+docs/articles
 docs/leadership/
+content/articles
+content/leadership
 
 # Claude Code project files
 .claude/

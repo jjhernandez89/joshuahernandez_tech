@@ -1,4 +1,4 @@
----
+﻿---
 title: "Synchronize Files And Directories"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -29,7 +29,7 @@ ls -l origin
 {{< /highlight >}}
 ```
 total 0
--rw-rw-r-- 1 chris chris 0 Jul 31 20:04 file.txt
+-rw-rw-r-- 1 josh josh 0 Jul 31 20:04 file.txt
 ```
 
 ## View Destination Directory Contents
@@ -66,5 +66,5 @@ ls -l destination/origin
 {{< /highlight >}}
 ```
 total 0
--rw-rw-r-- 1 chris chris 0 Jul 31 20:04 file.txt
+-rw-rw-r-- 1 josh josh 0 Jul 31 20:04 file.txt
 ```

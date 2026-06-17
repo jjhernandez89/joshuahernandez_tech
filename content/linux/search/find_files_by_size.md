@@ -1,4 +1,4 @@
----
+﻿---
 title: "Find Files By Size"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -18,12 +18,12 @@ ls -l
 {{< /highlight >}}
 ```
 total 8
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 data_science.csv,
-drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 marketing
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 marketing.txt,
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 product.html
-drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 sales
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 sales.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 data_science.csv,
+drwxrwxr-x 2 josh josh 4096 Jul 31 09:02 marketing
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 marketing.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 product.html
+drwxrwxr-x 2 josh josh 4096 Jul 31 09:02 sales
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 sales.txt,
 ```
 
 ## Find Find Files Smaller Than 1M
@@ -35,8 +35,8 @@ In this code, we want files smaller than (`-`) one (`1`) megabyte (`M`). You can
 find ~/linux_tutorials -size -1M
 {{< /highlight >}}
 ```
-/home/chris/linux_tutorials/sales.txt,
-/home/chris/linux_tutorials/marketing.txt,
-/home/chris/linux_tutorials/product.html
-/home/chris/linux_tutorials/data_science.csv,
+/home/josh/linux_tutorials/sales.txt,
+/home/josh/linux_tutorials/marketing.txt,
+/home/josh/linux_tutorials/product.html
+/home/josh/linux_tutorials/data_science.csv,
 ```

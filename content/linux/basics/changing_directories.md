@@ -1,4 +1,4 @@
----
+﻿---
 title: "Changing Directories"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -15,7 +15,7 @@ We can navigate Linux systems in the command line using the `cd` command.
 pwd
 {{< /highlight >}}
 ```
-/home/chris
+/home/josh
 ```
 
 ## List Subdirectories
@@ -32,7 +32,7 @@ anaconda3/  automatic_backups/  Desktop/  Documents/  Downloads/  Music/  nvvp_w
 ## Change To A Directory Using An Absolute Path
 
 {{< highlight markdown >}}
-cd /home/chris/anaconda3
+cd /home/josh/anaconda3
 {{< /highlight >}}
 
 ## View Current Working Directory
@@ -41,7 +41,7 @@ cd /home/chris/anaconda3
 pwd
 {{< /highlight >}}
 ```
-/home/chris/anaconda3
+/home/josh/anaconda3
 ```
 
 ## Go Up One Directory
@@ -56,7 +56,7 @@ cd ..
 pwd
 {{< /highlight >}}
 ```
-/home/chris
+/home/josh
 ```
 
 ## Go Up To A Subdirectory
@@ -71,7 +71,7 @@ cd anaconda3
 pwd
 {{< /highlight >}}
 ```
-/home/chris/anaconda3
+/home/josh/anaconda3
 ```
 
 Note: Linux systems often can autocomplete commands. We can take advantage of this by typing `cd` then the first letter of the subdirectory and pressing `tab`. Linux should autocomplete the name - saving us some time.

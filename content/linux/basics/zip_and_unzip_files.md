@@ -1,4 +1,4 @@
----
+﻿---
 title: "Zip And Unzip Files"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -33,8 +33,8 @@ ls -l
 {{< /highlight >}}
 ```
 total 8
--rw-rw-r-- 1 chris chris 68 Jul 31 13:15 battles.txt.gz
--rw-rw-r-- 1 chris chris 78 Jul 31 13:15 regiment.txt.gz
+-rw-rw-r-- 1 josh josh 68 Jul 31 13:15 battles.txt.gz
+-rw-rw-r-- 1 josh josh 78 Jul 31 13:15 regiment.txt.gz
 ```
 
 ## Unzip Files
@@ -50,6 +50,6 @@ ls -l
 {{< /highlight >}}
 ```
 total 8
--rw-rw-r-- 1 chris chris 36 Jul 31 13:17 battles.txt
--rw-rw-r-- 1 chris chris 46 Jul 31 13:17 regiment.txt
+-rw-rw-r-- 1 josh josh 36 Jul 31 13:17 battles.txt
+-rw-rw-r-- 1 josh josh 46 Jul 31 13:17 regiment.txt
 ```

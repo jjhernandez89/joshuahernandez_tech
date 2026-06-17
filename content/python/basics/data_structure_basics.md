@@ -1,4 +1,4 @@
----
+﻿---
 title: "Data Structure Basics"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -219,7 +219,7 @@ countries[2][2]
 
 ```python
 # Create a dictionary with key:value combos
-staff = {'Chris' : 'chris@stater.org',
+staff = {'Josh' : 'josh@stater.org',
          'Jake' : 'jake@stater.org',
          'Ashley' : 'ashley@stater.org',
          'Shelly' : 'shelly@stater.org'
@@ -229,20 +229,20 @@ staff = {'Chris' : 'chris@stater.org',
 
 ```python
 # Print the value using the key
-staff['Chris']
+staff['Josh']
 ```
 
 
 
 
-    'chris@stater.org'
+    'josh@stater.org'
 
 
 
 
 ```python
 # Delete a dictionary entry based on the key
-del staff['Chris']; staff
+del staff['Josh']; staff
 ```
 
 

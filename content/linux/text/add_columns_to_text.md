@@ -1,4 +1,4 @@
----
+﻿---
 title: "Add Columns To Text"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -10,7 +10,7 @@ draft: false
 ## Create A File With Comma Separated Text
 
 {{< highlight markdown >}}
-echo "chris, 34, male" >> staff.txt
+echo "josh, 34, male" >> staff.txt
 echo "sarah, 22, female" >> staff.txt
 echo "Bob, 59, male" >> staff.txt
 {{< /highlight >}}
@@ -21,7 +21,7 @@ echo "Bob, 59, male" >> staff.txt
 cat staff.txt
 {{< /highlight >}}
 ```
-chris, 34, male
+josh, 34, male
 sarah, 22, female
 Bob, 59, male
 ```
@@ -53,7 +53,7 @@ Add (`paste`) the content of `ages.txt` as a new column of `staff.txt` delimited
 paste -d ',' ages.txt staff.txt
 {{< /highlight >}}
 ```
- 34,chris, 34, male
+ 34,josh, 34, male
  22,sarah, 22, female
  59,Bob, 59, male
 ```

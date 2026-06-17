@@ -1,4 +1,4 @@
----
+﻿---
 title: "Copy Files And Directories"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -28,8 +28,8 @@ ls -l
 {{< /highlight >}}
 ```
 total 4
-drwxrwxr-x 2 chris chris 4096 Jul 24 08:49 example
--rw-rw-r-- 1 chris chris    0 Jul 24 08:49 file.txt
+drwxrwxr-x 2 josh josh 4096 Jul 24 08:49 example
+-rw-rw-r-- 1 josh josh    0 Jul 24 08:49 file.txt
 ```
 
 ## Copy File To Directory
@@ -51,7 +51,7 @@ ls -l
 {{< /highlight >}}
 ```
 total 0
--rw-rw-r-- 1 chris chris 0 Jul 24 08:49 file.txt
+-rw-rw-r-- 1 josh josh 0 Jul 24 08:49 file.txt
 ```
 
 ### `cp` Options:

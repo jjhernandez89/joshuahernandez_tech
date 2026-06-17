@@ -1,4 +1,4 @@
----
+﻿---
 title: "Find Program's Location"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -15,7 +15,7 @@ Use the `which` command to find the location of a program on the system. This is
 which python3
 {{< /highlight >}}
 ```
-/home/chris/anaconda3/bin/python3
+/home/josh/anaconda3/bin/python3
 ```
 
 Just to prove that this is true, we can change directory, `cd`, to that location and find the file itself.
@@ -23,7 +23,7 @@ Just to prove that this is true, we can change directory, `cd`, to that location
 ## Go To Program's Location
 
 {{< highlight markdown >}}
-cd /home/chris/anaconda3/bin/
+cd /home/josh/anaconda3/bin/
 {{< /highlight >}}
 
 ## List Contents Of Directory
@@ -34,13 +34,13 @@ The `python*` selection means we are only listing files starting with `python`.
 ls -l python*
 {{< /highlight >}}
 ```
-lrwxrwxrwx 1 chris chris       9 Oct 11  2017 python -> python3.6
-lrwxrwxrwx 1 chris chris       9 Oct 11  2017 python3 -> python3.6
--rwxrwxr-x 1 chris chris 3747848 Oct 11  2017 python3.6
-lrwxrwxrwx 1 chris chris      17 Oct 11  2017 python3.6-config -> python3.6m-config
-lrwxrwxrwx 1 chris chris       9 Oct 11  2017 python3.6m -> python3.6
--rwxrwxr-x 1 chris chris    3249 Oct 11  2017 python3.6m-config
-lrwxrwxrwx 1 chris chris      17 Oct 11  2017 python3-config -> python3.6m-config
+lrwxrwxrwx 1 josh josh       9 Oct 11  2017 python -> python3.6
+lrwxrwxrwx 1 josh josh       9 Oct 11  2017 python3 -> python3.6
+-rwxrwxr-x 1 josh josh 3747848 Oct 11  2017 python3.6
+lrwxrwxrwx 1 josh josh      17 Oct 11  2017 python3.6-config -> python3.6m-config
+lrwxrwxrwx 1 josh josh       9 Oct 11  2017 python3.6m -> python3.6
+-rwxrwxr-x 1 josh josh    3249 Oct 11  2017 python3.6m-config
+lrwxrwxrwx 1 josh josh      17 Oct 11  2017 python3-config -> python3.6m-config
 ```
 
 And there it is! Both `python` and `python3` are symbolic links to `python3.6`.

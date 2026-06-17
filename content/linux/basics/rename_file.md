@@ -1,4 +1,4 @@
----
+﻿---
 title: "Rename File"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -22,7 +22,7 @@ ls -l
 {{< /highlight >}}
 ```
 total 0
--rw-rw-r-- 1 chris chris 0 Jul 24 13:22 untitled.txt
+-rw-rw-r-- 1 josh josh 0 Jul 24 13:22 untitled.txt
 ```
 
 ## Make File
@@ -38,7 +38,7 @@ ls -l
 {{< /highlight >}}
 ```
 total 0
--rw-rw-r-- 1 chris chris 0 Jul 24 13:22 august_records.txt
+-rw-rw-r-- 1 josh josh 0 Jul 24 13:22 august_records.txt
 ```
 
 ### `mv` Options:

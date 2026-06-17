@@ -1,4 +1,4 @@
----
+﻿---
 title: "Parallel Processing"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -6,7 +6,7 @@ description: "Lightweight Parallel Processing in Python."
 type: technical_note
 draft: false
 ---
-This tutorial is inspired by Chris Kiehl's [great post on multiprocessing](http://chriskiehl.com/article/parallelism-in-one-line/).
+This tutorial is inspired by Josh Kiehl's [great post on multiprocessing](http://chriskiehl.com/article/parallelism-in-one-line/).
 
 ## Preliminaries
 

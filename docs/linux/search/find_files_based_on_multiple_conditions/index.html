@@ -129,12 +129,12 @@ MathJax.Hub.Config({
 <div class="highlight"><pre class="chroma"><code class="language-markdown" data-lang="markdown">ls -l</code></pre></div>
 
 <pre><code>total 8
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 data_science.csv,
-drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 marketing
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 marketing.txt,
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 product.html
-drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 sales
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 sales.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 data_science.csv,
+drwxrwxr-x 2 josh josh 4096 Jul 31 09:02 marketing
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 marketing.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 product.html
+drwxrwxr-x 2 josh josh 4096 Jul 31 09:02 sales
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 sales.txt,
 </code></pre>
 
 <h2 id="find-files-and-greater-than-500mbs">Find Files And Greater Than 500MBs</h2>
@@ -143,18 +143,18 @@ drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 sales
 
 <div class="highlight"><pre class="chroma"><code class="language-markdown" data-lang="markdown">find ~ \( -type f \) -and \( -size +500M \)</code></pre></div>
 
-<pre><code>/home/chris/anaconda3/lib/python3.6/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so
-/home/chris/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
-/home/chris/Downloads/cuda_9.0.176_384.81_linux.run
+<pre><code>/home/josh/anaconda3/lib/python3.6/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so
+/home/josh/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
+/home/josh/Downloads/cuda_9.0.176_384.81_linux.run
 </code></pre>
 
 <h2 id="find-files-that-have-permission-300-or-are-greater-than-500mbs">Find Files That Have Permission 300 Or Are Greater Than 500MBs</h2>
 
 <div class="highlight"><pre class="chroma"><code class="language-markdown" data-lang="markdown">find ~ \( -perm 0300 \) -or \( -size +500M \)</code></pre></div>
 
-<pre><code>/home/chris/anaconda3/lib/python3.6/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so
-/home/chris/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
-/home/chris/Downloads/cuda_9.0.176_384.81_linux.run
+<pre><code>/home/josh/anaconda3/lib/python3.6/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so
+/home/josh/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
+/home/josh/Downloads/cuda_9.0.176_384.81_linux.run
 </code></pre>
 
 </div>

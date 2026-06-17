@@ -1,4 +1,4 @@
----
+﻿---
 title: "Append Outputs And Errors To File"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -15,7 +15,7 @@ To write both the output and the errors of a program to a file, we can use the `
 pwd
 {{< /highlight >}}
 ```
-/home/chris/example_directory
+/home/josh/example_directory
 ```
 
 ## Create Code That Will Produce An Error
@@ -48,7 +48,7 @@ pwd -thisisafakeargumenttoproduceerror &>> log.txt
 cat log.txt
 {{< /highlight >}}
 ```
-/home/chris/example_directory
+/home/josh/example_directory
 -bash: pwd: -t: invalid option
 pwd: usage: pwd [-LP]
 ```

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Multiple Commands On One Line"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -17,6 +17,6 @@ mkdir example_directory; touch example_file.txt; ls -l
 {{< /highlight >}}
 ```
 total 4
-drwxrwxr-x 2 chris chris 4096 Jul 25 16:31 example_directory
--rw-rw-r-- 1 chris chris    0 Jul 25 16:31 example_file.txt
+drwxrwxr-x 2 josh josh 4096 Jul 25 16:31 example_directory
+-rw-rw-r-- 1 josh josh    0 Jul 25 16:31 example_file.txt
 ```

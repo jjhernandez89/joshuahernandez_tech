@@ -1,4 +1,4 @@
----
+﻿---
 title: "Extract Text"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -12,7 +12,7 @@ draft: false
 ## Create A File With Comma Separated Text
 
 {{< highlight markdown >}}
-echo "chris, 34, male" >> staff.txt
+echo "josh, 34, male" >> staff.txt
 echo "sarah, 22, female" >> staff.txt
 echo "Bob, 59, male" >> staff.txt
 {{< /highlight >}}
@@ -23,7 +23,7 @@ echo "Bob, 59, male" >> staff.txt
 cat staff.txt
 {{< /highlight >}}
 ```
-chris, 34, male
+josh, 34, male
 sarah, 22, female
 Bob, 59, male
 ```

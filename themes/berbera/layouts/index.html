@@ -1,1038 +1,687 @@
-{{ define "main" }}
-<main>
-    <div class="homepage">
-        <div class="row">
-            <div class="col-sm-12">
-                <h1>
-                    <span class="minor_line">Technical Notes On Using</span>
-                    <br>
-                    <span class="major_line">Data Science &amp; Artificial Intelligence</span>
-                    <br>
-                    <span class="minor_line">To Fight For Something That Matters</span>
-                </h1>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-sm-12 blurb">
-                <p>
-                    <a href="https://joshuahernandez.tech/about/joshua_hernandez/">I am a data scientist</a> with a decade of
-                    experience applying statistical
-                    learning, artificial intelligence, and software engineering to political, social, and humanitarian
-                    efforts
-                    -- from election monitoring to disaster relief. I lead the data science team at
-                    <a href="http://www.devoted.com/">Devoted Health</a>, helping fix America's health care system.</p>
-                <p>Learning machine learning? Check out my
-                    <a href="https://machinelearningflashcards.com">Machine Learning Flashcards</a> or my book,
-                    <a href="https://amzn.to/2HwnWty">Machine Learning With Python Cookbook</a>.</p>
-            </div>
-        </div>
-        <!--
-        <div class="row" id="leadership">
-            <div class="col-sm-12">
-                <h3 class="category_header">Leadership</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Communication</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/communication/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Culture</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/culture/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Hiring</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/hiring/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Learning</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/learning/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Meetings</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/meetings/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Self</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/self/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Strategy</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/strategy/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Getting Things Done</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/getting_things_done/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Other</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/leadership/other/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        -->
-
-        <div class="row" id="machine_learning">
-            <div class="col-sm-12">
-                <h3 class="category_header">Machine Learning</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Vectors, Matrices, And Arrays</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/vectors_matrices_and_arrays/").Reverse }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Basics</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/basics/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Preprocessing Structured Data</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/preprocessing_structured_data/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Preprocessing Images</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/preprocessing_images/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Preprocessing Text</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/preprocessing_text/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Preprocessing Dates And Times</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/preprocessing_dates_and_times/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Feature Engineering</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/feature_engineering/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Feature Selection</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/feature_selection/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Model Evaluation</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/model_evaluation/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Model Selection</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/model_selection/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Linear Regression</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/linear_regression/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Logistic Regression</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/logistic_regression/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Trees And Forests</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/trees_and_forests/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Nearest Neighbors</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/nearest_neighbors/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Support Vector Machines</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/support_vector_machines/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Naive Bayes</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/naive_bayes/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Clustering</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/machine_learning/clustering/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="deep_learning">
-            <div class="col-sm-12">
-                <h3 class="category_header">Deep Learning</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Keras</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/deep_learning/keras/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="python">
-            <div class="col-sm-12">
-                <h3 class="category_header">Python</h3>
-            </div>
-        </div>
-
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Basics</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/python/basics/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Data Wrangling</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/python/data_wrangling/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Data Visualization</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/python/data_visualization/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Web Scraping</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/python/web_scraping/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Testing</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/python/testing/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Logging</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/python/logging/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Other</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/python/other/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="statistics">
-            <div class="col-sm-12">
-                <h3 class="category_header">Statistics</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Frequentist</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/statistics/frequentist/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="scala">
-            <div class="col-sm-12">
-                <h3 class="category_header">Scala</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/scala/basics/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="regex">
-            <div class="col-sm-12">
-                <h3 class="category_header">Regular Expressions</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/regex/patterns/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="postgresql">
-            <div class="col-sm-12">
-                <h3 class="category_header">PostgreSQL</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Basics</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/postgresql/basics/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Add, Delete, Change Rows</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/postgresql/add_delete_change/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Merging And Joining</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/postgresql/merging_and_joining/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Tables</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/postgresql/tables/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Text</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/postgresql/text/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Numeric</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/postgresql/numeric/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Dates</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/postgresql/dates/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="mathematics">
-            <div class="col-sm-12">
-                <h3 class="category_header">Mathematics</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/mathematics/basics/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="aws">
-            <div class="col-sm-12">
-                <h3 class="category_header">AWS</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/aws/basics/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                            {{ range (where .Pages "File.Dir" "in" "/aws/s3/cli/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                            {{ range (where .Pages "File.Dir" "in" "/s3/boto/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="computer_science">
-            <div class="col-sm-12">
-                <h3 class="category_header">Computer Science</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Algorithms</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/computer_science/algorithms/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="linux">
-            <div class="col-sm-12">
-                <h3 class="category_header">Linux Command Line</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Basics</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/linux/basics/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Inputs And Outputs</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/linux/inputs_and_outputs/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Search</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/linux/search/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Text</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/linux/text/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Flow Control</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/linux/flow_control/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <h4 class="card-header">Processes</h4>
-                    <div class="card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/linux/processes/").ByTitle }}
-                            <li>
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row" id="articles">
-            <div class="col-sm-12">
-                <h3 class="category_header">Articles</h3>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="card">
-                    <div class="article_list card-body">
-                        <ul>
-                            {{ range (where .Pages "File.Dir" "in" "/articles/") }}
-                            <li>
-                                {{ .PublishDate.Format "Jan 2006" }} -
-                                <a href="{{.Permalink}}">{{.Title}}</a>
-                            </li>
-                            {{ end }}
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joshua Hernandez — Technical Notes</title>
+  <meta name="description" content="Technical notes and tutorials on Python, Machine Learning, Deep Learning, SQL, Linux, AWS, and more by Joshua Hernandez.">
+  <meta property="og:title" content="Joshua Hernandez — Technical Notes">
+  <meta property="og:description" content="Technical notes on Python, ML, Deep Learning, SQL, Linux, AWS, and more.">
+  <meta property="og:url" content="https://joshuahernandez.tech/">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <style>
+    /* Notes-page-specific overrides */
+    html, body { height: 100%; }
+    .content-area { overflow-y: auto; }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav" role="navigation">
+  <a class="nav-brand" href="/">
+    Joshua <span class="accent">Hernandez</span>
+  </a>
+  <div class="nav-links">
+    <a class="nav-link active" href="/">Notes</a>
+    <a class="nav-link" href="/resume.html">Resume</a>
+    <a class="nav-link" href="https://www.linkedin.com/in/joshua-hernandez-95543918/" target="_blank" rel="noopener" title="LinkedIn">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+  </div>
+</nav>
+
+<!-- ===== MAIN LAYOUT ===== -->
+<div class="notes-layout">
+
+  <!-- ----- SIDEBAR ----- -->
+  <aside class="sidebar" role="complementary">
+    <div class="sidebar-top">
+      <h2>Topics</h2>
+      <input
+        type="search"
+        id="search"
+        class="sidebar-search"
+        placeholder="Search tutorials…"
+        aria-label="Search tutorials"
+        autocomplete="off"
+      >
+      <div id="search-clear" class="sidebar-search-clear">
+        <i class="fa-solid fa-xmark"></i> Clear search
+      </div>
     </div>
+    <nav class="category-nav" id="category-list" aria-label="Topic categories"></nav>
+  </aside>
 
-</main>
-{{ end }}
+  <!-- ----- CONTENT ----- -->
+  <main class="content-area" id="content-main" role="main"></main>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <p>
+    &copy; 2025 Joshua Hernandez &mdash;
+    <a href="https://www.linkedin.com/in/joshua-hernandez-95543918/" target="_blank" rel="noopener">LinkedIn</a>
+    &middot;
+    <a href="/resume.html">Resume</a>
+    &middot;
+    <a href="mailto:Joshua.Hernandez.1989@gmail.com">Email</a>
+  </p>
+</footer>
+
+<script>
+/* =========================================================
+   NOTES DATA
+   ========================================================= */
+const NOTES = [
+  {
+    id: 'aws', label: 'AWS', icon: '<i class="fa-brands fa-aws"></i>',
+    subs: [
+      { id: 'basics', label: 'Basics', tutorials: ['run_project_jupyter_on_amazon_ec2'] },
+      { id: 's3/cli', label: 'S3 CLI', tutorials: ['create_bucket', 'list_buckets'] }
+    ]
+  },
+  {
+    id: 'computer_science', label: 'Computer Science', icon: '<i class="fa-solid fa-microchip"></i>',
+    subs: [
+      { id: 'algorithms', label: 'Algorithms', tutorials: ['big-o_notation','binary_search','bubble_sort','insertion_sort','selection_sort'] }
+    ]
+  },
+  {
+    id: 'deep_learning', label: 'Deep Learning', icon: '<i class="fa-solid fa-brain"></i>',
+    subs: [
+      { id: 'keras', label: 'Keras / TensorFlow', tutorials: [
+        'adding_dropout','convolutional_neural_network',
+        'feedforward_neural_network_for_binary_classification',
+        'feedforward_neural_network_for_multiclass_classification',
+        'feedforward_neural_network_for_regression','images',
+        'k-fold_cross-validating_neural_networks','lstm_recurrent_neural_network',
+        'neural_network_early_stopping','neural_network_weight_regularization',
+        'preprocessing_data_for_neural_networks','save_model_training_progress',
+        'tuning_neural_network_hyperparameters','visualize_loss_history',
+        'visualize_neural_network_architecture','visualize_performance_history'
+      ]}
+    ]
+  },
+  {
+    id: 'git', label: 'Git', icon: '<i class="fa-brands fa-git-alt"></i>',
+    subs: [
+      { id: null, label: 'Resources', tutorials: ['github_cheatsheet'] }
+    ]
+  },
+  {
+    id: 'linux', label: 'Linux', icon: '<i class="fa-brands fa-linux"></i>',
+    subs: [
+      { id: 'basics', label: 'Basics', tutorials: [
+        'archive_and_unarchive_files','change_permissions','changing_directories',
+        'check_current_date_and_time','copy_files_and_directories','create_command',
+        'create_directory','create_file','create_sequential_list_of_files_or_directories',
+        'create_symbolic_links','delete_files_and_directories',
+        'delete_files_and_subdirectories_in_current_directory','exit_terminal_session',
+        'get_help_with_a_command','get_information_on_a_file','list_avaliable_commands',
+        'list_contents_of_a_directory','move_files_and_directories',
+        'multiple_commands_on_one_line','ping_website','rename_file','see_disk_drive_space',
+        'see_free_memory','see_who_is_logged_in','select_files_based_on_filename',
+        'synchronize_files_and_directories','track_route_of_network_traffic',
+        'view_current_working_directory','view_file_contents','view_file_type',
+        'view_first_and_last_parts_of_files','zip_and_unzip_directories','zip_and_unzip_files'
+      ]},
+      { id: 'environment', label: 'Environment', tutorials: ['create_environment_variables','view_aliases','view_environment_variables'] },
+      { id: 'flow_control', label: 'Flow Control', tutorials: ['for_loops','if_else_for_integers','if_else_for_strings','if_else_with_multiple_conditions'] },
+      { id: 'inputs_and_outputs', label: 'Inputs & Outputs', tutorials: [
+        'append_error_to_file','append_file_contents_to_another_file','append_outputs_to_file',
+        'append_output_and_errors_to_file','chain_multiple_commands','concatenate_multiple_files',
+        'save_output_to_file_in_middle_of_command_chain','silence_errors','sort_rows',
+        'write_errors_to_file','write_output_to_file'
+      ]},
+      { id: 'processes', label: 'Processes', tutorials: ['list_processes','monitor_processes'] },
+      { id: 'search', label: 'Search', tutorials: [
+        'find_directories','find_files','find_files_based_on_multiple_conditions',
+        'find_files_by_filename','find_files_by_size','find_programs_location',
+        'find_symbolic_links','search_contents_of_all_files_of_certain_type',
+        'search_contents_of_a_file','search_file_names'
+      ]},
+      { id: 'text', label: 'Text', tutorials: [
+        'adding_line_numbers','add_columns_to_text','comparing_text_files',
+        'count_unique_rows','extract_text','find_and_replace',
+        'join_and_sort_text','join_columns','quickly_view_file_contents'
+      ]}
+    ]
+  },
+  {
+    id: 'machine_learning', label: 'Machine Learning', icon: '<i class="fa-solid fa-robot"></i>',
+    subs: [
+      { id: 'basics', label: 'Basics', tutorials: [
+        'loading_features_from_dictionaries','loading_scikit-learns_boston_housing_dataset',
+        'loading_scikit-learns_digits-dataset','loading_scikit-learns_iris_dataset',
+        'make_simulated_data_for_classification','make_simulated_data_for_clustering',
+        'make_simulated_data_for_regression','perceptron_in_scikit-learn',
+        'saving_machine_learning_models'
+      ]},
+      { id: 'clustering', label: 'Clustering', tutorials: [
+        'agglomerative_clustering','dbscan_clustering','evaluating_clustering',
+        'k-means_clustering','meanshift_clustering','minibatch_k-means_clustering'
+      ]},
+      { id: 'feature_engineering', label: 'Feature Engineering', tutorials: [
+        'dimensionality_reduction_on_sparse_feature_matrix','dimensionality_reduction_with_kernel_pca',
+        'dimensionality_reduction_with_pca','feature_extraction_with_pca',
+        'group_observations_using_clustering','lda_for_dimensionality_reduction',
+        'select_best_number_of_components_in_lda','select_best_number_of_components_in_tsvd'
+      ]},
+      { id: 'feature_selection', label: 'Feature Selection', tutorials: [
+        'anova_f-value_for_feature_selection','chi-squared_for_feature_selection',
+        'drop_highly_correlated_features','recursive_feature_elimination',
+        'variance_thresholding_binary_features','variance_thresholding_for_feature_selection'
+      ]},
+      { id: 'linear_regression', label: 'Linear Regression', tutorials: [
+        'adding_interaction_terms','create_interaction_features',
+        'effect_of_alpha_on_lasso_regression','lasso_regression',
+        'linear_regression_scikitlearn','linear_regression_using_scikit-learn',
+        'ridge_regression','selecting_best_alpha_value_in_ridge_regression'
+      ]},
+      { id: 'logistic_regression', label: 'Logistic Regression', tutorials: [
+        'fast_c_hyperparameter_tuning','handling_imbalanced_classes_in_logistic_regression',
+        'logistic_regression','logistic_regression_on_very_large_data',
+        'logistic_regression_with_l1_regularization','one-vs-rest_logistic_regression'
+      ]},
+      { id: 'model_evaluation', label: 'Model Evaluation', tutorials: [
+        'accuracy','create_baseline_classification_model','create_baseline_regression_model',
+        'cross-validaton','cross_validation_parameter_tuning_grid_search',
+        'cross_validation_pipeline','custom_performance_metric','f1_score',
+        'generate_text_reports_on_performance','nested_cross_validation',
+        'plot_the_learning_curve','plot_the_receiving_operating_characteristic_curve',
+        'plot_the_validation_curve','precision','recall',
+        'split_data_into_training_and_test_sets'
+      ]},
+      { id: 'model_selection', label: 'Model Selection', tutorials: [
+        'find_best_preprocessing_steps_during_model_selection',
+        'hyperparameter_tuning_using_grid_search','hyperparameter_tuning_using_random_search',
+        'model_selection_using_grid_search','pipelines_with_parameter_optimization'
+      ]},
+      { id: 'naive_bayes', label: 'Naive Bayes', tutorials: [
+        'bernoulli_naive_bayes_classifier','calibrate_predicted_probabilities',
+        'gaussian_naive_bayes_classifier','multinomial_logistic_regression',
+        'multinomial_naive_bayes_classifier','naive_bayes_classifier_from_scratch'
+      ]},
+      { id: 'nearest_neighbors', label: 'Nearest Neighbors', tutorials: [
+        'identifying_best_value_of_k','k-nearest_neighbors_classifer',
+        'radius_based_nearest_neighbor_classifier'
+      ]},
+      { id: 'preprocessing_dates_and_times', label: 'Preprocessing: Dates & Times', tutorials: [
+        'break_up_dates_and_times_into_multiple_features',
+        'calculate_difference_between_dates_and_times','convert_pandas_column_timezone',
+        'convert_strings_to_dates','encode_days_of_the_week',
+        'handling_missing_values_in_time_series','handling_time_zones',
+        'lag_a_time_feature','rolling_time_windows','select_date_and_time_ranges'
+      ]},
+      { id: 'preprocessing_images', label: 'Preprocessing: Images', tutorials: [
+        'binarize_image','blurring_images','cropping_images','detect_edges',
+        'enhance_contrast_of_color_image','enhance_contrast_of_greyscale_image',
+        'harris_corner_detector','installing_opencv','isolate_colors','load_images',
+        'remove_backgrounds','save_images','sharpen_images',
+        'ski-tomasi_corner_detector','using_mean_color_as_a_feature'
+      ]},
+      { id: 'preprocessing_structured_data', label: 'Preprocessing: Structured Data', tutorials: [
+        'convert_pandas_categorical_column_into_integers_for_scikit-learn',
+        'delete_observations_with_missing_values','deleting_missing_values',
+        'detecting_outliers','discretize_features','encoding_ordinal_categorical_features',
+        'handling_imbalanced_classes_with_downsampling',
+        'handling_imbalanced_classes_with_upsampling','handling_outliers',
+        'impute_missing_values_with_means','imputing_missing_class_labels',
+        'imputing_missing_class_labels_using_k-nearest_neighbors',
+        'normalizing_observations','one-hot_encode_features_with_multiple_labels',
+        'one-hot_encode_nominal_categorical_features','preprocessing_categorical_features',
+        'preprocessing_iris_data','rescale_a_feature','standardize_a_feature'
+      ]},
+      { id: 'preprocessing_text', label: 'Preprocessing: Text', tutorials: [
+        'bag_of_words','parse_html','remove_punctuation','remove_stop_words',
+        'replace_characters','stemming_words','strip_whitespace',
+        'tag_parts_of_speech','tf-idf','tokenize_text'
+      ]},
+      { id: 'support_vector_machines', label: 'Support Vector Machines', tutorials: [
+        'calibrate_predicted_probabilities_in_svc','find_nearest_neighbors',
+        'find_support_vectors','imbalanced_classes_in_svm',
+        'plot_support_vector_classifier_hyperplane','support_vector_classifier',
+        'svc_parameters_using_rbf_kernel'
+      ]},
+      { id: 'trees_and_forests', label: 'Trees & Forests', tutorials: [
+        'adaboost_classifier','decision_tree_classifier','decision_tree_regression',
+        'feature_importance','feature_selection_using_random_forest',
+        'handle_imbalanced_classes_in_random_forests','random_forest_classifier',
+        'random_forest_classifier_example','random_forest_regressor',
+        'select_important_features_in_random_forest',
+        'titanic_competition_with_random_forest','visualize_a_decision_tree'
+      ]},
+      { id: 'vectors_matrices_and_arrays', label: 'Vectors, Matrices & Arrays', tutorials: [
+        'adding_and_subtracting_matrices','apply_operations_to_elements',
+        'calculate_average_variance_and_standard_deviation',
+        'calculate_dot_product_of_two_vectors','calculate_the_determinant_of_a_matrix',
+        'calculate_the_trace_of_a_matrix','converting_a_dictionary_into_a_matrix',
+        'create_a_matrix','create_a_sparse_matrix','create_a_vector',
+        'describe_a_matrix','find_maximum_and_minimum','find_the_rank_of_a_matrix',
+        'flatten_a_matrix','getting_the_diagonal_of_a_matrix','invert_a_matrix',
+        'reshape_an_array','selecting_elements_in_an_array',
+        'transpose_a_vector_or_matrix'
+      ]}
+    ]
+  },
+  {
+    id: 'mathematics', label: 'Mathematics', icon: '<i class="fa-solid fa-square-root-variable"></i>',
+    subs: [
+      { id: 'basics', label: 'Basics', tutorials: ['argmin_and_argmax'] }
+    ]
+  },
+  {
+    id: 'postgresql', label: 'PostgreSQL', icon: '<i class="fa-solid fa-database"></i>',
+    subs: [
+      { id: 'add_delete_change', label: 'Add, Delete & Change', tutorials: [
+        'add_column','change_values','create_column_aliases',
+        'create_column_condition_on_another_column','create_column_of_values',
+        'create_primary_key','delete_all_rows','delete_duplicates','delete_primary_key',
+        'delete_rows','delete_rows_that_dont_exist_in_another_table',
+        'export_to_csv','import_csv','insert_rows','update_rows_based_on_another_table'
+      ]},
+      { id: 'basics', label: 'Basics', tutorials: [
+        'apply_operation_to_column','compare_values_to_subquery',
+        'copy_rows_from_one_table_to_another','count_rows','count_unique_values',
+        'create_column_index','create_postgresql_database_with_python',
+        'create_subquery','create_view','delete_view','examine_a_query',
+        'group_rows','group_rows_with_conditions','if_else','list_indexed_columns',
+        'list_tables_in_database','rename_columns_in_views','replace_missing_values',
+        'retrieve_only_a_few_rows','retrieve_random_subset_of_rows','retrieve_rows',
+        'retrieve_rows_based_on_condition','retrieve_rows_based_on_multiple_conditions',
+        'retrieve_rows_where_value_matches_element_of_list','retrieve_subset_columns',
+        'retrieving_missing_values','save_queries_as_variables',
+        'select_highest_value_in_each_group','select_values_between_two_values',
+        'sort_rows','sort_rows_in_groups','test_if_rows_exist_in_subquery',
+        'use_column_aliases_with_where_clause','view_unique_values'
+      ]},
+      { id: 'dates', label: 'Dates', tutorials: ['adding_or_substracting_time','calculate_time_duration'] },
+      { id: 'merging_and_joining', label: 'Merging & Joining', tutorials: [
+        'all_unique_values_in_two_tables','cartesian_product','concatenate_multiple_tables',
+        'find_values_in_both_tables','find_values_in_one_table_and_not_another',
+        'inner_join','join_multiple_tables','left_join','outer_join',
+        'right_join','self_join','stack_tables'
+      ]},
+      { id: 'numeric', label: 'Numeric', tutorials: [
+        'calculate_running_total','calculate_sum_of_column','convert_floats_to_integers',
+        'mathematical_operations_on_column','max_min_and_average_of_column'
+      ]},
+      { id: 'tables', label: 'Tables', tutorials: [
+        'copy_table_structure','create_table','create_table_with_default_values',
+        'create_table_with_uuids','create_temporary_table','delete_table',
+        'delete_table_with_views','duplicate_table','list_columns_in_table',
+        'show_column_information','view_size_of_table'
+      ]},
+      { id: 'text', label: 'Text', tutorials: [
+        'concatenate_values','extract_characters_from_strings',
+        'lower_case_and_upper_case','partial_string_match'
+      ]}
+    ]
+  },
+  {
+    id: 'python', label: 'Python', icon: '<i class="fa-brands fa-python"></i>',
+    subs: [
+      { id: 'basics', label: 'Basics', tutorials: [
+        'add_padding_around_string','all_combinations_of_a_list_of_objects',
+        'any_all_max_min_sum','applying_functions_to_list_items',
+        'apply_operations_over_items_in_lists','arithmetic_basics','assignment_operators',
+        'breaking_up_string_variables','brute_force_d20_simulator','cartesian_product',
+        'chain_together_lists','cleaning_text','compare_two_dictionaries',
+        'concurrent_processing','continue_and_break_loops','convert_html_symbols_to_strings',
+        'create_a_new_file_and_the_write_to_it','create_a_temporary_file',
+        'data_structure_basics','date_and_time_basics','dictionary_basics',
+        'display_json','display_scientific_notation_as_floats','exiting_a_loop',
+        'filter_items_in_list_with_filter','find_the_max_value_in_a_dictionary',
+        'flatten_list_of_lists','formatting_numbers','for_loops',
+        'functions_vs_generators','function_annotation_examples','function_basics',
+        'generating_random_numbers_with_numpy','generator_expressions',
+        'hard_wrapping_text','how_to_use_default_dicts','ifelse_on_any_or_all_elements',
+        'if_and_if_else_statements','indexing_and_slicing_numpy_arrays',
+        'iterate_ifelse_over_list','iterate_over_multiple_lists_simultaneously',
+        'iterating_over_dictionary_keys','lambda_functions',
+        'list_all_files_of_particular_type_in_directory','logical_operations',
+        'looping_over_two_lists','math_operations','mocking_functions',
+        'nested_for_loops_using_list_comprehension','nesting_lists',
+        'numpy_array_basics','numpy_array_basic_operations','numpy_indexing_and_slicing',
+        'parallel_processing','partial_function_applications','priority_queues',
+        'queues_and_stacks','recursive_functions','repr_vs_str',
+        'schedule_run_in_the_future','select_random_element_from_list',
+        'set_the_color_of_a_matplotlib','sort_a_list_by_last_name',
+        'sort_a_list_of_strings_by_length','store_api_credentials_for_open_source_projects',
+        'strings_to_datetime','string_formatting','string_indexing','string_operations',
+        'swapping_variable_values','try_except_finally','unpacking_a_tuple',
+        'unpacking_function_arguments','use_command_line_arguments_in_a_function',
+        'using_named_tuples_to_store_data','while_statements'
+      ]},
+      { id: 'data_visualization', label: 'Data Visualization', tutorials: [
+        'matplotlib_back_to_back_bar_plot','matplotlib_bar_plot','matplotlib_grouped_bar_plot',
+        'matplotlib_histogram','matplotlib_percentage_stacked_bar_plot','matplotlib_pie_chart',
+        'matplotlib_scatterplot_from_pandas','matplotlib_simple_example',
+        'matplotlib_simple_scatterplot','seaborn_color_palettes',
+        'seaborn_pandas_timeseries_plot','seaborn_scatterplot'
+      ]},
+      { id: 'data_wrangling', label: 'Data Wrangling', tutorials: [
+        'break_list_into_chunks_of_equal_size','columns_shared_by_two_data_frames',
+        'construct_a_dictionary_from_multiple_lists','convert_categorical_to_numeric',
+        'create_list_from_dictionary_keys_and_values','creating_counts_of_items',
+        'csv_to_python_code','enumerate_a_list','filter_dataframes',
+        'geocoding_and_reverse_geocoding','geolocate_a_city_and_country',
+        'geolocate_a_city_or_country','group_pandas_data_by_hour_of_the_day',
+        'load_excel_file_into_pandas','load_json_file_into_pandas',
+        'pandas_apply_function_by_group','pandas_apply_operations_to_dataframes',
+        'pandas_apply_operations_to_groups','pandas_assign_new_column_dataframe',
+        'pandas_change_column_of_strings','pandas_convert_categorical_to_dummies',
+        'pandas_convert_numeric_categorical_to_numeric_with_patsy',
+        'pandas_convert_to_datetime','pandas_create_column_using_conditional',
+        'pandas_create_column_with_loop','pandas_create_pipeline','pandas_crosstabs',
+        'pandas_dataframe_count_values','pandas_dataframe_descriptive_stats',
+        'pandas_dataframe_examples','pandas_dataframe_importing_csv',
+        'pandas_dataframe_load_xls','pandas_dataframe_ranking_rows',
+        'pandas_dataframe_reindexing','pandas_data_structures','pandas_delete_duplicates',
+        'pandas_dropping_column_and_rows','pandas_expand_cells_containing_lists',
+        'pandas_find_largest_value_in_column','pandas_find_unique_values',
+        'pandas_group_by_time','pandas_group_data_by_time','pandas_group_rows_by',
+        'pandas_hierarchical_data','pandas_join_merge_dataframe','pandas_list_comprehension',
+        'pandas_list_unique_values_in_column','pandas_long_to_wide',
+        'pandas_lowercase_column_names','pandas_make_new_columns_using_functions',
+        'pandas_map_values_to_values','pandas_missing_data','pandas_moving_average',
+        'pandas_normalize_column','pandas_pivot_tables','pandas_regex_to_create_columns',
+        'pandas_rename_column_headers','pandas_rename_multiple_columns',
+        'pandas_replace_values','pandas_sampling_dataframe','pandas_saving_dataframe_as_csv',
+        'pandas_search_column_for_value','pandas_selecting_rows_on_conditions',
+        'pandas_select_rows_containing_values','pandas_select_rows_multiple_filters',
+        'pandas_select_rows_when_column_has_certain_values','pandas_sorting_rows_dataframe',
+        'pandas_split_lat_and_long_into_variables','pandas_string_munging',
+        'pandas_time_series_basics','pandas_with_seaborn','regex_by_example',
+        'regular_expressions_basics','streaming_data_pipeline'
+      ]},
+      { id: 'logging', label: 'Logging', tutorials: ['basic_logging'] },
+      { id: 'object_oriented', label: 'Object-Oriented', tutorials: ['create_attributes','create_a_class','create_methods'] },
+      { id: 'other', label: 'Other', tutorials: ['aisle_seat_probabilities','generate_tweets_using_markov_chain','mine_a_twitter_hashtags_and_words','scipy_simple_clustering'] },
+      { id: 'testing', label: 'Testing', tutorials: ['simple_unit_test','testable_documentation','test_code_speed','test_for_a_specific_exception','test_if_an_output_is_close_to_a_value'] },
+      { id: 'web_scraping', label: 'Web Scraping', tutorials: ['beautiful_soup_drill_down','beautiful_soup_html_basics','monitor_a_website'] }
+    ]
+  },
+  {
+    id: 'regex', label: 'Regex', icon: '<i class="fa-solid fa-magnifying-glass"></i>',
+    subs: [
+      { id: 'patterns', label: 'Patterns', tutorials: [
+        'match_any_character','match_any_of_a_list_of_symbols',
+        'match_any_of_series_of_characters','match_any_of_series_of_words',
+        'match_a_symbol','match_a_unicode_character','match_a_word',
+        'match_dates','match_email_addresses','match_exact_text',
+        'match_integers_of_any_length','match_text_between_html_tags',
+        'match_times','match_urls','match_us_phone_numbers',
+        'match_us_uk_spellings','match_words_with_certain_ending','match_zip_codes'
+      ]}
+    ]
+  },
+  {
+    id: 'scala', label: 'Scala', icon: '<i class="fa-solid fa-code"></i>',
+    subs: [
+      { id: 'basics', label: 'Basics', tutorials: [
+        'break_a_sequence_into_groups','change_data_type',
+        'chuck_sequence_into_equal_sized_groups','compare_two_floats',
+        'create_a_range','extract_substring_using_regex','filter_a_sequence',
+        'find_largest_key_or_value_in_a_map','flatten_sequence_of_sequences',
+        'format_numbers_as_currency','for_looping','for_loop_a_map','if_else',
+        'increment_and_decrement_numbers','insert_variables_into_strings',
+        'iterate_over_a_map','loop_a_collection','make_numbers_pretty',
+        'mapping_a_function_to_a_collection','matching_conditions','mutable_maps',
+        'n_dimension_arrays','partial_functions','random_integer_between_two_values',
+        'replacing_parts_of_strings','search_a_map','search_strings',
+        'search_strings_with_regex','set_operations_on_sequences',
+        'sorting_sequences','split_strings','try_catch_finally',
+        'variables_and_values','zip_together_two_lists'
+      ]}
+    ]
+  },
+  {
+    id: 'statistics', label: 'Statistics', icon: '<i class="fa-solid fa-chart-bar"></i>',
+    subs: [
+      { id: 'frequentist', label: 'Frequentist', tutorials: [
+        'bessel_correction','demonstrate_the_central_limit_theorem',
+        'pearsons_correlation_coefficient','probability_mass_functions',
+        'spearmans_rank_correlation','t-tests','variance_and_standard_deviation'
+      ]}
+    ]
+  }
+];
+
+/* =========================================================
+   HELPERS
+   ========================================================= */
+const ACRONYMS = {
+  pca:'PCA', svm:'SVM', svc:'SVC', lstm:'LSTM', knn:'KNN', lda:'LDA',
+  dbscan:'DBSCAN', aws:'AWS', api:'API', html:'HTML', csv:'CSV',
+  json:'JSON', xls:'XLS', us:'US', uk:'UK', sql:'SQL', oop:'OOP',
+  roc:'ROC', tsvd:'TSVD', ec2:'EC2', ml:'ML', ai:'AI', gcp:'GCP',
+};
+
+function slugToTitle(slug) {
+  let title = slug.replace(/[-_]/g, ' ')
+    .split(' ')
+    .map(w => ACRONYMS[w.toLowerCase()] || (w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()))
+    .join(' ');
+  title = title
+    .replace(/\bTf Idf\b/g, 'TF-IDF')
+    .replace(/\bK Fold\b/g, 'K-Fold')
+    .replace(/\bK Means\b/g, 'K-Means')
+    .replace(/\bK Nearest\b/g, 'K-Nearest')
+    .replace(/\bBig O\b/g, 'Big-O');
+  return title;
+}
+
+function tutUrl(catId, subId, tutId) {
+  return subId ? `/${catId}/${subId}/${tutId}/` : `/${catId}/${tutId}/`;
+}
+
+function countCat(cat) {
+  return cat.subs.reduce((s, sub) => s + sub.tutorials.length, 0);
+}
+
+function totalAll() {
+  return NOTES.reduce((s, c) => s + countCat(c), 0);
+}
+
+/* =========================================================
+   STATE
+   ========================================================= */
+let activeCategory = null;
+let searchQuery    = '';
+
+/* =========================================================
+   RENDER — SIDEBAR
+   ========================================================= */
+function renderSidebar() {
+  const list = document.getElementById('category-list');
+  list.innerHTML = '';
+
+  // "All" row
+  const allEl = document.createElement('div');
+  allEl.className = 'cat-item' + (activeCategory === null && !searchQuery ? ' active' : '');
+  allEl.innerHTML = `<span class="cat-icon"><i class="fa-solid fa-layer-group"></i></span><span class="cat-label">All Topics</span><span class="cat-count">${totalAll()}</span>`;
+  allEl.addEventListener('click', () => selectCategory(null));
+  list.appendChild(allEl);
+
+  NOTES.forEach(cat => {
+    const count = countCat(cat);
+    const el = document.createElement('div');
+    el.className = 'cat-item' + (activeCategory === cat.id ? ' active' : '');
+    el.innerHTML = `<span class="cat-icon">${cat.icon}</span><span class="cat-label">${cat.label}</span><span class="cat-count">${count}</span>`;
+    el.addEventListener('click', () => selectCategory(cat.id));
+    list.appendChild(el);
+  });
+}
+
+/* =========================================================
+   RENDER — MAIN CONTENT
+   ========================================================= */
+function renderContent() {
+  const main = document.getElementById('content-main');
+  if (searchQuery) { renderSearch(main); return; }
+  if (activeCategory === null) { renderOverview(main); }
+  else { renderCategory(main); }
+}
+
+function renderOverview(main) {
+  const total = totalAll();
+  main.innerHTML = `
+    <div class="content-header">
+      <h1>Technical Notes</h1>
+      <p>${total.toLocaleString()} tutorials across ${NOTES.length} topics — click a category to explore.</p>
+    </div>
+    <div class="overview-grid" id="overview-grid"></div>
+  `;
+  const grid = document.getElementById('overview-grid');
+  NOTES.forEach(cat => {
+    const count = countCat(cat);
+    const subLabels = cat.subs.map(s => s.label).join(' · ');
+    const card = document.createElement('div');
+    card.className = 'overview-card';
+    card.innerHTML = `
+      <div class="overview-card-icon">${cat.icon}</div>
+      <div class="overview-card-title">${cat.label}</div>
+      <div class="overview-card-count"><strong>${count}</strong> tutorial${count !== 1 ? 's' : ''}</div>
+      <div class="overview-card-subs">${subLabels}</div>
+    `;
+    card.addEventListener('click', () => selectCategory(cat.id));
+    grid.appendChild(card);
+  });
+}
+
+function renderCategory(main) {
+  const cat = NOTES.find(c => c.id === activeCategory);
+  if (!cat) { renderOverview(main); return; }
+  const count = countCat(cat);
+  let html = `
+    <div class="content-header">
+      <h1>${cat.icon} ${cat.label}</h1>
+      <p>${count} tutorial${count !== 1 ? 's' : ''} in ${cat.subs.length} section${cat.subs.length !== 1 ? 's' : ''}</p>
+    </div>
+  `;
+  cat.subs.forEach(sub => {
+    const links = sub.tutorials
+      .map(t => `<a class="tutorial-link" href="${tutUrl(cat.id, sub.id, t)}" target="_blank" rel="noopener">${slugToTitle(t)}</a>`)
+      .join('');
+    html += `
+      <div class="subcategory-section">
+        <h2 class="subcategory-title">${sub.label} <span class="sub-count">${sub.tutorials.length}</span></h2>
+        <div class="tutorial-list">${links}</div>
+      </div>
+    `;
+  });
+  main.innerHTML = html;
+}
+
+function renderSearch(main) {
+  const q = searchQuery.toLowerCase();
+  const results = [];
+  NOTES.forEach(cat => {
+    cat.subs.forEach(sub => {
+      const matches = sub.tutorials.filter(t =>
+        t.toLowerCase().includes(q) || slugToTitle(t).toLowerCase().includes(q)
+      );
+      if (matches.length) results.push({ cat, sub, matches });
+    });
+  });
+
+  if (!results.length) {
+    main.innerHTML = `
+      <div class="content-header"><h1>Search</h1><p>No tutorials found for &ldquo;${esc(searchQuery)}&rdquo;.</p></div>
+      <p class="no-results"><i class="fa-regular fa-face-sad-tear"></i> Try a different term.</p>
+    `;
+    return;
+  }
+
+  const total = results.reduce((s, r) => s + r.matches.length, 0);
+  let html = `
+    <div class="content-header">
+      <h1>Search &mdash; &ldquo;${esc(searchQuery)}&rdquo;</h1>
+      <p>${total} tutorial${total !== 1 ? 's' : ''} found across ${results.length} section${results.length !== 1 ? 's' : ''}</p>
+    </div>
+  `;
+  results.forEach(({ cat, sub, matches }) => {
+    const links = matches
+      .map(t => `<a class="tutorial-link" href="${tutUrl(cat.id, sub.id, t)}" target="_blank" rel="noopener">${slugToTitle(t)}</a>`)
+      .join('');
+    html += `
+      <div class="search-group">
+        <div class="search-group-label">${cat.icon} ${cat.label} &rsaquo; ${sub.label}</div>
+        <div class="tutorial-list">${links}</div>
+      </div>
+    `;
+  });
+  main.innerHTML = html;
+}
+
+function esc(str) {
+  return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+/* =========================================================
+   STATE TRANSITIONS
+   ========================================================= */
+function selectCategory(id) {
+  activeCategory = id;
+  searchQuery    = '';
+  const searchEl = document.getElementById('search');
+  if (searchEl) searchEl.value = '';
+  document.getElementById('search-clear').classList.remove('visible');
+  if (id) {
+    history.replaceState(null, '', '#' + id);
+  } else {
+    history.replaceState(null, '', window.location.pathname);
+  }
+  renderSidebar();
+  renderContent();
+  document.getElementById('content-main').scrollTop = 0;
+}
+
+/* =========================================================
+   INIT
+   ========================================================= */
+document.addEventListener('DOMContentLoaded', () => {
+  // Honour URL hash
+  const hash = window.location.hash.slice(1);
+  if (hash && NOTES.find(c => c.id === hash)) {
+    activeCategory = hash;
+  }
+
+  renderSidebar();
+  renderContent();
+
+  // Search
+  const searchEl  = document.getElementById('search');
+  const clearBtn  = document.getElementById('search-clear');
+
+  searchEl.addEventListener('input', () => {
+    searchQuery = searchEl.value.trim();
+    if (searchQuery) {
+      clearBtn.classList.add('visible');
+      activeCategory = null;
+      renderSidebar();
+    } else {
+      clearBtn.classList.remove('visible');
+    }
+    renderContent();
+  });
+
+  clearBtn.addEventListener('click', () => {
+    searchEl.value = '';
+    searchQuery = '';
+    clearBtn.classList.remove('visible');
+    renderContent();
+  });
+});
+</script>
+
+</body>
+</html>

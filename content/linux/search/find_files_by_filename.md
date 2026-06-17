@@ -1,4 +1,4 @@
----
+﻿---
 title: "Find Files By Filename"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -18,12 +18,12 @@ ls -l
 {{< /highlight >}}
 ```
 total 8
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 data_science.csv,
-drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 marketing
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 marketing.txt,
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 product.html
-drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 sales
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 sales.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 data_science.csv,
+drwxrwxr-x 2 josh josh 4096 Jul 31 09:02 marketing
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 marketing.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 product.html
+drwxrwxr-x 2 josh josh 4096 Jul 31 09:02 sales
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 sales.txt,
 ```
 
 ## Find Files Named `product.html`

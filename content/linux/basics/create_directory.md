@@ -1,4 +1,4 @@
----
+﻿---
 title: "Create Directory"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -16,19 +16,19 @@ ls -l
 {{< /highlight >}}
 ```
 total 60
-drwxrwxr-x 20 chris chris 4096 Oct 11  2017 anaconda3
-drwxrwxr-x  2 chris chris 4096 Oct 13  2017 automatic_backups
-drwxr-xr-x  3 chris chris 4096 Oct 21  2017 Desktop
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Documents
-drwxr-xr-x  2 chris chris 4096 Jul 19 10:47 Downloads
--rw-r--r--  1 chris chris 8980 Oct 10  2017 examples.desktop
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Music
-drwxrwxr-x  4 chris chris 4096 Oct 11  2017 nvvp_workspace
-drwxr-xr-x  2 chris chris 4096 Oct 11  2017 Pictures
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Public
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Templates
-drwxrwxr-x  7 chris chris 4096 Oct 11  2017 tensorflow
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Videos
+drwxrwxr-x 20 josh josh 4096 Oct 11  2017 anaconda3
+drwxrwxr-x  2 josh josh 4096 Oct 13  2017 automatic_backups
+drwxr-xr-x  3 josh josh 4096 Oct 21  2017 Desktop
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Documents
+drwxr-xr-x  2 josh josh 4096 Jul 19 10:47 Downloads
+-rw-r--r--  1 josh josh 8980 Oct 10  2017 examples.desktop
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Music
+drwxrwxr-x  4 josh josh 4096 Oct 11  2017 nvvp_workspace
+drwxr-xr-x  2 josh josh 4096 Oct 11  2017 Pictures
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Public
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Templates
+drwxrwxr-x  7 josh josh 4096 Oct 11  2017 tensorflow
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Videos
 ```
 
 ## Make A New Directory
@@ -44,18 +44,18 @@ ls -l
 {{< /highlight >}}
 ```
 total 64
-drwxrwxr-x 20 chris chris 4096 Oct 11  2017 anaconda3
-drwxrwxr-x  2 chris chris 4096 Oct 13  2017 automatic_backups
-drwxr-xr-x  3 chris chris 4096 Oct 21  2017 Desktop
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Documents
-drwxr-xr-x  2 chris chris 4096 Jul 19 10:47 Downloads
-drwxrwxr-x  2 chris chris 4096 Jul 22 12:39 example_directory
--rw-r--r--  1 chris chris 8980 Oct 10  2017 examples.desktop
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Music
-drwxrwxr-x  4 chris chris 4096 Oct 11  2017 nvvp_workspace
-drwxr-xr-x  2 chris chris 4096 Oct 11  2017 Pictures
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Public
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Templates
-drwxrwxr-x  7 chris chris 4096 Oct 11  2017 tensorflow
-drwxr-xr-x  2 chris chris 4096 Oct 10  2017 Videos
+drwxrwxr-x 20 josh josh 4096 Oct 11  2017 anaconda3
+drwxrwxr-x  2 josh josh 4096 Oct 13  2017 automatic_backups
+drwxr-xr-x  3 josh josh 4096 Oct 21  2017 Desktop
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Documents
+drwxr-xr-x  2 josh josh 4096 Jul 19 10:47 Downloads
+drwxrwxr-x  2 josh josh 4096 Jul 22 12:39 example_directory
+-rw-r--r--  1 josh josh 8980 Oct 10  2017 examples.desktop
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Music
+drwxrwxr-x  4 josh josh 4096 Oct 11  2017 nvvp_workspace
+drwxr-xr-x  2 josh josh 4096 Oct 11  2017 Pictures
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Public
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Templates
+drwxrwxr-x  7 josh josh 4096 Oct 11  2017 tensorflow
+drwxr-xr-x  2 josh josh 4096 Oct 10  2017 Videos
 ```

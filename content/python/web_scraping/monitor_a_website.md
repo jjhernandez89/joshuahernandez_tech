@@ -1,4 +1,4 @@
----
+﻿---
 title: "Monitor A Website For Changes With Python"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -57,7 +57,7 @@ while True:
     # but if the word "Google" occurs any other number of times,
     else:
         # create an email message with just a subject line,
-        msg = 'Subject: This is Chris\'s script talking, CHECK GOOGLE!'
+        msg = 'Subject: This is Josh\'s script talking, CHECK GOOGLE!'
         # set the 'from' address,
         fromaddr = 'YOUR_EMAIL_ADDRESS'
         # set the 'to' addresses,
@@ -84,5 +84,5 @@ while True:
 
     From: YOUR_EMAIL_ADDRESS
     To: ['AN_EMAIL_ADDRESS', 'A_SECOND_EMAIL_ADDRESS', 'A_THIRD_EMAIL_ADDRESS']
-    Message: Subject: This is Chris's script talking, CHECK GOOGLE!
+    Message: Subject: This is Josh's script talking, CHECK GOOGLE!
 

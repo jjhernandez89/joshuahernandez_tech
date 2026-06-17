@@ -1,4 +1,4 @@
----
+﻿---
 title: "Create File"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -51,7 +51,7 @@ ls -l
 {{< /highlight >}}
 ```
 total 4
--rw-rw-r-- 1 chris chris  0 Jul 22 12:46 another_empty_file.txt
--rw-rw-r-- 1 chris chris  0 Jul 22 12:44 empty_file.txt
--rw-rw-r-- 1 chris chris 10 Jul 22 12:46 hello_world.txt
+-rw-rw-r-- 1 josh josh  0 Jul 22 12:46 another_empty_file.txt
+-rw-rw-r-- 1 josh josh  0 Jul 22 12:44 empty_file.txt
+-rw-rw-r-- 1 josh josh 10 Jul 22 12:46 hello_world.txt
 ```

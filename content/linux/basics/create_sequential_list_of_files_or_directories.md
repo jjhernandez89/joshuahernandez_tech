@@ -1,4 +1,4 @@
----
+﻿---
 title: "Create Sequential List Of Files And Directories"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -26,13 +26,13 @@ ls -l
 {{< /highlight >}}
 ```
 total 16
-drwxrwxr-x 2 chris chris 4096 Jul 29 11:17 data_2015
-drwxrwxr-x 2 chris chris 4096 Jul 29 11:17 data_2016
-drwxrwxr-x 2 chris chris 4096 Jul 29 11:17 data_2017
-drwxrwxr-x 2 chris chris 4096 Jul 29 11:17 data_2018
--rw-rw-r-- 1 chris chris    0 Jul 29 11:18 script_version_1.py
--rw-rw-r-- 1 chris chris    0 Jul 29 11:18 script_version_2.py
--rw-rw-r-- 1 chris chris    0 Jul 29 11:18 script_version_3.py
--rw-rw-r-- 1 chris chris    0 Jul 29 11:18 script_version_4.py
--rw-rw-r-- 1 chris chris    0 Jul 29 11:18 script_version_5.py
+drwxrwxr-x 2 josh josh 4096 Jul 29 11:17 data_2015
+drwxrwxr-x 2 josh josh 4096 Jul 29 11:17 data_2016
+drwxrwxr-x 2 josh josh 4096 Jul 29 11:17 data_2017
+drwxrwxr-x 2 josh josh 4096 Jul 29 11:17 data_2018
+-rw-rw-r-- 1 josh josh    0 Jul 29 11:18 script_version_1.py
+-rw-rw-r-- 1 josh josh    0 Jul 29 11:18 script_version_2.py
+-rw-rw-r-- 1 josh josh    0 Jul 29 11:18 script_version_3.py
+-rw-rw-r-- 1 josh josh    0 Jul 29 11:18 script_version_4.py
+-rw-rw-r-- 1 josh josh    0 Jul 29 11:18 script_version_5.py
 ```

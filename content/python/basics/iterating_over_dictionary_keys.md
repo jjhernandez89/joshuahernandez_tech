@@ -1,4 +1,4 @@
----
+﻿---
 title: "Iterating Over Dictionary Keys"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -14,7 +14,7 @@ Officers = {'Michael Mulligan': 'Red Army',
             'Steven Johnson': 'Blue Army',
             'Jessica Billars': 'Green Army',
             'Sodoni Dogla': 'Purple Army',
-            'Chris Jefferson': 'Orange Army'}
+            'Josh Jefferson': 'Orange Army'}
 ```
 
 
@@ -25,7 +25,7 @@ Officers
 
 
 
-    {'Chris Jefferson': 'Orange Army',
+    {'Josh Jefferson': 'Orange Army',
      'Jessica Billars': 'Green Army',
      'Michael Mulligan': 'Red Army',
      'Sodoni Dogla': 'Purple Army',
@@ -37,8 +37,8 @@ Officers
 
 
 ```python
-# Display all dictionary entries where the key doesn't start with 'Chris'
-{keys : Officers[keys] for keys in Officers if not keys.startswith('Chris')}
+# Display all dictionary entries where the key doesn't start with 'Josh'
+{keys : Officers[keys] for keys in Officers if not keys.startswith('Josh')}
 ```
 
 
@@ -51,4 +51,4 @@ Officers
 
 
 
-Notice that the entry for 'Chris Jefferson' is not returned.
+Notice that the entry for 'Josh Jefferson' is not returned.

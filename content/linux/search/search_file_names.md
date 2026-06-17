@@ -1,4 +1,4 @@
----
+﻿---
 title: "Search Filenames"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -17,10 +17,10 @@ locate bashrc
 ```
 /etc/bash.bashrc
 /etc/skel/.bashrc
-/home/chris/.bashrc
-/home/chris/.bashrc-anaconda3.bak
-/home/chris/anaconda3/lib/python3.6/site-packages/pexpect/bashrc.sh
-/home/chris/anaconda3/pkgs/pexpect-4.2.1-py36h3b9d41b_0/lib/python3.6/site-packages/pexpect/bashrc.sh
+/home/josh/.bashrc
+/home/josh/.bashrc-anaconda3.bak
+/home/josh/anaconda3/lib/python3.6/site-packages/pexpect/bashrc.sh
+/home/josh/anaconda3/pkgs/pexpect-4.2.1-py36h3b9d41b_0/lib/python3.6/site-packages/pexpect/bashrc.sh
 /usr/share/base-files/dot.bashrc
 /usr/share/doc/adduser/examples/adduser.local.conf.examples/bash.bashrc
 /usr/share/doc/adduser/examples/adduser.local.conf.examples/skel/dot.bashrc

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Select Random Element From A List"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -18,7 +18,7 @@ from random import choice
 
 ```python
 # Make a list of crew members
-crew_members = ['Steve', 'Stacy', 'Miller', 'Chris', 'Bill', 'Jack']
+crew_members = ['Steve', 'Stacy', 'Miller', 'Josh', 'Bill', 'Jack']
 ```
 
 ## Select Random Item From List

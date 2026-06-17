@@ -125,7 +125,7 @@ MathJax.Hub.Config({
 <span class="kn">import</span> <span class="nn">re</span></code></pre></div>
 <h2 id="create-some-text">Create some text</h2>
 <div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="c1"># Create a variable containing a text string</span>
-<span class="n">text</span> <span class="o">=</span> <span class="s1">&#39;Chris: 12:34am. Steve: 16:30&#39;</span></code></pre></div>
+<span class="n">text</span> <span class="o">=</span> <span class="s1">&#39;Josh: 12:34am. Steve: 16:30&#39;</span></code></pre></div>
 <h2 id="apply-regex">Apply regex</h2>
 <div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="c1"># Find any text that fits the regex</span>
 <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;([0-1]\d:[0-5]\d)\s*(?:AM|PM)?&#39;</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span></code></pre></div>

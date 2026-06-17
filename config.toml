@@ -5,7 +5,7 @@ theme = "berbera"
 
 pygmentsCodeFences=true
 pygmentsUseClasses=true
-canonifyURLs=true
+canonifyURLs=false
 publishDir="docs"
 disableKinds = ["taxonomy", "taxonomyTerm"]
 

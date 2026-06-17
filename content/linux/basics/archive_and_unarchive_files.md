@@ -1,4 +1,4 @@
----
+﻿---
 title: "Archive And Unarchive Files"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -34,8 +34,8 @@ ls -l
 {{< /highlight >}}
 ```
 total 24
-drwxrwxr-x 2 chris chris  4096 Jul 31 13:23 regiment_data
--rw-rw-r-- 1 chris chris 10240 Jul 31 13:25 regiment.tar
+drwxrwxr-x 2 josh josh  4096 Jul 31 13:23 regiment_data
+-rw-rw-r-- 1 josh josh 10240 Jul 31 13:25 regiment.tar
 ```
 
 ## Uncompress Directory
@@ -53,8 +53,8 @@ ls -l
 {{< /highlight >}}
 ```
 total 24
--rw-rw-r-- 1 chris chris    36 Jul 31 13:17 battles.txt
-drwxrwxr-x 2 chris chris  4096 Jul 31 13:23 regiment_data
--rw-rw-r-- 1 chris chris 10240 Jul 31 13:25 regiment.tar
--rw-rw-r-- 1 chris chris    46 Jul 31 13:17 regiment.txt
+-rw-rw-r-- 1 josh josh    36 Jul 31 13:17 battles.txt
+drwxrwxr-x 2 josh josh  4096 Jul 31 13:23 regiment_data
+-rw-rw-r-- 1 josh josh 10240 Jul 31 13:25 regiment.tar
+-rw-rw-r-- 1 josh josh    46 Jul 31 13:17 regiment.txt
 ```

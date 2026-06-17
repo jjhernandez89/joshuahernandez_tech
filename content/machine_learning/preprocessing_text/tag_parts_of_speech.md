@@ -1,4 +1,4 @@
----
+﻿---
 title: "Tag Parts Of Speech"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -20,7 +20,7 @@ from nltk import word_tokenize
 
 ```python
 # Create text
-text_data = "Chris loved outdoor running"
+text_data = "Josh loved outdoor running"
 ```
 
 ## Tag Parts Of Speech
@@ -37,7 +37,7 @@ text_tagged
 
 
 
-    [('Chris', 'NNP'), ('loved', 'VBD'), ('outdoor', 'RP'), ('running', 'VBG')]
+    [('Josh', 'NNP'), ('loved', 'VBD'), ('outdoor', 'RP'), ('running', 'VBG')]
 
 
 

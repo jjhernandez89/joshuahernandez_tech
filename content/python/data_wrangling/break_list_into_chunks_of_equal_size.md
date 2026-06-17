@@ -1,4 +1,4 @@
----
+﻿---
 title: "Break A List Into N-Sized Chunks"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -15,7 +15,7 @@ Credit for this nifty function goes to Ned Batchelder who [posted it on StackOve
 
 ```python
 # Create a list of first names
-first_names = ['Steve', 'Jane', 'Sara', 'Mary','Jack','Bob', 'Bily', 'Boni', 'Chris','Sori', 'Will', 'Won','Li']
+first_names = ['Steve', 'Jane', 'Sara', 'Mary','Jack','Bob', 'Bily', 'Boni', 'Josh','Sori', 'Will', 'Won','Li']
 ```
 
 
@@ -38,7 +38,7 @@ list(chunks(first_names, 5))
 
 
     [['Steve', 'Jane', 'Sara', 'Mary', 'Jack'],
-     ['Bob', 'Bily', 'Boni', 'Chris', 'Sori'],
+     ['Bob', 'Bily', 'Boni', 'Josh', 'Sori'],
      ['Will', 'Won', 'Li']]
 
 

@@ -1,4 +1,4 @@
----
+﻿---
 title: "View Current Working Directory"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -15,5 +15,5 @@ Often we want to view the current working directory. To do this we can use the `
 pwd
 {{< /highlight >}}
 ```
-/home/chris
+/home/josh
 ```

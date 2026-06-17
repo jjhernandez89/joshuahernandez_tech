@@ -1,4 +1,4 @@
----
+﻿---
 title: "Find Files Based On Multiple Conditions"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -18,12 +18,12 @@ ls -l
 {{< /highlight >}}
 ```
 total 8
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 data_science.csv,
-drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 marketing
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 marketing.txt,
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 product.html
-drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 sales
--rw-rw-r-- 1 chris chris    0 Jul 31 09:02 sales.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 data_science.csv,
+drwxrwxr-x 2 josh josh 4096 Jul 31 09:02 marketing
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 marketing.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 product.html
+drwxrwxr-x 2 josh josh 4096 Jul 31 09:02 sales
+-rw-rw-r-- 1 josh josh    0 Jul 31 09:02 sales.txt,
 ```
 
 ## Find Files And Greater Than 500MBs
@@ -34,9 +34,9 @@ drwxrwxr-x 2 chris chris 4096 Jul 31 09:02 sales
 find ~ \( -type f \) -and \( -size +500M \)
 {{< /highlight >}}
 ```
-/home/chris/anaconda3/lib/python3.6/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so
-/home/chris/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
-/home/chris/Downloads/cuda_9.0.176_384.81_linux.run
+/home/josh/anaconda3/lib/python3.6/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so
+/home/josh/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
+/home/josh/Downloads/cuda_9.0.176_384.81_linux.run
 ```
 
 ## Find Files That Have Permission 300 Or Are Greater Than 500MBs
@@ -45,7 +45,7 @@ find ~ \( -type f \) -and \( -size +500M \)
 find ~ \( -perm 0300 \) -or \( -size +500M \)
 {{< /highlight >}}
 ```
-/home/chris/anaconda3/lib/python3.6/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so
-/home/chris/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
-/home/chris/Downloads/cuda_9.0.176_384.81_linux.run
+/home/josh/anaconda3/lib/python3.6/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so
+/home/josh/Downloads/Anaconda3-5.2.0-Linux-x86_64.sh
+/home/josh/Downloads/cuda_9.0.176_384.81_linux.run
 ```

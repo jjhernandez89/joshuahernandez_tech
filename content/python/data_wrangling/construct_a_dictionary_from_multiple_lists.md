@@ -1,4 +1,4 @@
----
+﻿---
 title: "Construct A Dictionary From Multiple Lists"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -13,7 +13,7 @@ aliases:
 
 ```python
 # Create a list of theofficer's name
-officer_names = ['Sodoni Dogla', 'Chris Jefferson', 'Jessica Billars', 'Michael Mulligan', 'Steven Johnson']
+officer_names = ['Sodoni Dogla', 'Josh Jefferson', 'Jessica Billars', 'Michael Mulligan', 'Steven Johnson']
 
 # Create a list of the officer's army
 officer_armies = ['Purple Army', 'Orange Army', 'Green Army', 'Red Army', 'Blue Army']
@@ -30,7 +30,7 @@ dict(zip(officer_names, officer_armies))
 
 
 
-    {'Chris Jefferson': 'Orange Army',
+    {'Josh Jefferson': 'Orange Army',
      'Jessica Billars': 'Green Army',
      'Michael Mulligan': 'Red Army',
      'Sodoni Dogla': 'Purple Army',

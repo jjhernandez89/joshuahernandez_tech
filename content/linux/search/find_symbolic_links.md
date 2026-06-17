@@ -1,4 +1,4 @@
----
+﻿---
 title: "Find Symbolic Links"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -19,13 +19,13 @@ ls -l
 {{< /highlight >}}
 ```
 total 8
--rw-rw-r-- 1 chris chris    0 Jul 29 21:21 data_science.csv,
-drwxrwxr-x 2 chris chris 4096 Jul 29 21:21 marketing
-lrwxrwxrwx 1 chris chris    9 Jul 29 21:58 marketing.txt -> sales.txt
--rw-rw-r-- 1 chris chris    0 Jul 29 21:21 marketing.txt,
--rw-rw-r-- 1 chris chris    0 Jul 29 21:21 product.html
-drwxrwxr-x 2 chris chris 4096 Jul 29 21:21 sales
--rw-rw-r-- 1 chris chris    0 Jul 29 21:21 sales.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 29 21:21 data_science.csv,
+drwxrwxr-x 2 josh josh 4096 Jul 29 21:21 marketing
+lrwxrwxrwx 1 josh josh    9 Jul 29 21:58 marketing.txt -> sales.txt
+-rw-rw-r-- 1 josh josh    0 Jul 29 21:21 marketing.txt,
+-rw-rw-r-- 1 josh josh    0 Jul 29 21:21 product.html
+drwxrwxr-x 2 josh josh 4096 Jul 29 21:21 sales
+-rw-rw-r-- 1 josh josh    0 Jul 29 21:21 sales.txt,
 ```
 
 ## Find All Symbolic Links In A Given File Path
@@ -36,5 +36,5 @@ drwxrwxr-x 2 chris chris 4096 Jul 29 21:21 sales
 find ~/example_directory -type l
 {{< /highlight >}}
 ```
-/home/chris/example_directory/marketing.txt
+/home/josh/example_directory/marketing.txt
 ```

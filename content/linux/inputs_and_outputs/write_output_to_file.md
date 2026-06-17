@@ -1,4 +1,4 @@
----
+﻿---
 title: "Write Output To File"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -22,11 +22,11 @@ ls -l
 {{< /highlight >}}
 ```
 total 8
--rw-rw-r-- 1 chris chris    0 Jul 26 11:23 config.txt
--rw-rw-r-- 1 chris chris    0 Jul 26 11:23 data.csv
--rw-rw-r-- 1 chris chris    0 Jul 26 11:23 readme.md
-drwxrwxr-x 2 chris chris 4096 Jul 26 11:23 sales_data
-drwxrwxr-x 2 chris chris 4096 Jul 26 11:23 scripts
+-rw-rw-r-- 1 josh josh    0 Jul 26 11:23 config.txt
+-rw-rw-r-- 1 josh josh    0 Jul 26 11:23 data.csv
+-rw-rw-r-- 1 josh josh    0 Jul 26 11:23 readme.md
+drwxrwxr-x 2 josh josh 4096 Jul 26 11:23 sales_data
+drwxrwxr-x 2 josh josh 4096 Jul 26 11:23 scripts
 ```
 
 ## Redirect `ls`'s Standard Output To File
@@ -44,10 +44,10 @@ cat directory_contents.txt
 {{< /highlight >}}
 ```
 total 8
--rw-rw-r-- 1 chris chris    0 Jul 26 11:23 config.txt
--rw-rw-r-- 1 chris chris    0 Jul 26 11:23 data.csv
--rw-rw-r-- 1 chris chris    0 Jul 26 11:24 directory_contents.txt
--rw-rw-r-- 1 chris chris    0 Jul 26 11:23 readme.md
-drwxrwxr-x 2 chris chris 4096 Jul 26 11:23 sales_data
-drwxrwxr-x 2 chris chris 4096 Jul 26 11:23 scripts
+-rw-rw-r-- 1 josh josh    0 Jul 26 11:23 config.txt
+-rw-rw-r-- 1 josh josh    0 Jul 26 11:23 data.csv
+-rw-rw-r-- 1 josh josh    0 Jul 26 11:24 directory_contents.txt
+-rw-rw-r-- 1 josh josh    0 Jul 26 11:23 readme.md
+drwxrwxr-x 2 josh josh 4096 Jul 26 11:23 sales_data
+drwxrwxr-x 2 josh josh 4096 Jul 26 11:23 scripts
 ```

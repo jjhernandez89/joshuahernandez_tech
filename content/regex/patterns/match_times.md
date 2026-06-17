@@ -1,4 +1,4 @@
----
+﻿---
 title: "Match Times"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -19,7 +19,7 @@ import re
 
 ```python
 # Create a variable containing a text string
-text = 'Chris: 12:34am. Steve: 16:30'
+text = 'Josh: 12:34am. Steve: 16:30'
 ```
 
 ## Apply regex

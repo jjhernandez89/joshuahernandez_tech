@@ -1,4 +1,4 @@
----
+﻿---
 title: "Match Email Addresses"
 author: "Joshua Hernandez"
 date: 2017-12-20T11:53:49-07:00
@@ -19,7 +19,7 @@ import re
 
 ```python
 # Create a variable containing a text string
-text =  'My email is chris@hotmail.com, thanks! No, I am at bob@data.ninja.'
+text =  'My email is josh@hotmail.com, thanks! No, I am at bob@data.ninja.'
 ```
 
 ## Apply regex
@@ -39,6 +39,6 @@ re.findall(r'[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9]+', text)
 
 
 
-    ['chris@hotmail.com', 'bob@data.ninja']
+    ['josh@hotmail.com', 'bob@data.ninja']
 
 

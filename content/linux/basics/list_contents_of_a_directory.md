@@ -1,4 +1,4 @@
----
+﻿---
 title: "List The Contents Of A Directory"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -32,25 +32,25 @@ ls -l
 {{< /highlight >}}
 ```
 total 188
-drwxrwxr-x   2 chris chris 12288 Oct 11  2017 bin
-drwxrwxr-x   2 chris chris  4096 Oct 11  2017 compiler_compat
-drwxrwxr-x   2 chris chris 20480 Oct 11  2017 conda-meta
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 doc
-drwxrwxr-x   7 chris chris  4096 Oct 11  2017 etc
-drwxrwxr-x  31 chris chris 12288 Oct 11  2017 include
-drwxrwxr-x  22 chris chris 36864 Oct 11  2017 lib
-drwxrwxr-x   4 chris chris  4096 Oct 11  2017 libexec
--rw-r--r--   1 chris chris  5350 Sep 24  2017 LICENSE.txt
-drwxrwxr-x  97 chris chris  4096 Oct 11  2017 mkspecs
-drwxrwxr-x   2 chris chris  4096 Oct 11  2017 phrasebooks
-drwxrwxr-x 244 chris chris 36864 Oct 11  2017 pkgs
-drwxrwxr-x  16 chris chris  4096 Oct 11  2017 plugins
-drwxrwxr-x  14 chris chris  4096 Oct 11  2017 qml
-drwxrwxr-x  29 chris chris  4096 Oct 11  2017 share
-drwxrwxr-x   4 chris chris  4096 Oct 11  2017 ssl
-drwxrwxr-x   2 chris chris 12288 Oct 11  2017 translations
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 var
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 x86_64-conda_cos6-linux-gnu
+drwxrwxr-x   2 josh josh 12288 Oct 11  2017 bin
+drwxrwxr-x   2 josh josh  4096 Oct 11  2017 compiler_compat
+drwxrwxr-x   2 josh josh 20480 Oct 11  2017 conda-meta
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 doc
+drwxrwxr-x   7 josh josh  4096 Oct 11  2017 etc
+drwxrwxr-x  31 josh josh 12288 Oct 11  2017 include
+drwxrwxr-x  22 josh josh 36864 Oct 11  2017 lib
+drwxrwxr-x   4 josh josh  4096 Oct 11  2017 libexec
+-rw-r--r--   1 josh josh  5350 Sep 24  2017 LICENSE.txt
+drwxrwxr-x  97 josh josh  4096 Oct 11  2017 mkspecs
+drwxrwxr-x   2 josh josh  4096 Oct 11  2017 phrasebooks
+drwxrwxr-x 244 josh josh 36864 Oct 11  2017 pkgs
+drwxrwxr-x  16 josh josh  4096 Oct 11  2017 plugins
+drwxrwxr-x  14 josh josh  4096 Oct 11  2017 qml
+drwxrwxr-x  29 josh josh  4096 Oct 11  2017 share
+drwxrwxr-x   4 josh josh  4096 Oct 11  2017 ssl
+drwxrwxr-x   2 josh josh 12288 Oct 11  2017 translations
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 var
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 x86_64-conda_cos6-linux-gnu
 ```
 
 ## List All Contents Of Directory (Including Hidden Files) 
@@ -70,25 +70,25 @@ ls -lh
 {{< /highlight >}}
 ```
 total 188K
-drwxrwxr-x   2 chris chris  12K Oct 11  2017 bin
-drwxrwxr-x   2 chris chris 4.0K Oct 11  2017 compiler_compat
-drwxrwxr-x   2 chris chris  20K Oct 11  2017 conda-meta
-drwxrwxr-x   3 chris chris 4.0K Oct 11  2017 doc
-drwxrwxr-x   7 chris chris 4.0K Oct 11  2017 etc
-drwxrwxr-x  31 chris chris  12K Oct 11  2017 include
-drwxrwxr-x  22 chris chris  36K Oct 11  2017 lib
-drwxrwxr-x   4 chris chris 4.0K Oct 11  2017 libexec
--rw-r--r--   1 chris chris 5.3K Sep 24  2017 LICENSE.txt
-drwxrwxr-x  97 chris chris 4.0K Oct 11  2017 mkspecs
-drwxrwxr-x   2 chris chris 4.0K Oct 11  2017 phrasebooks
-drwxrwxr-x 244 chris chris  36K Oct 11  2017 pkgs
-drwxrwxr-x  16 chris chris 4.0K Oct 11  2017 plugins
-drwxrwxr-x  14 chris chris 4.0K Oct 11  2017 qml
-drwxrwxr-x  29 chris chris 4.0K Oct 11  2017 share
-drwxrwxr-x   4 chris chris 4.0K Oct 11  2017 ssl
-drwxrwxr-x   2 chris chris  12K Oct 11  2017 translations
-drwxrwxr-x   3 chris chris 4.0K Oct 11  2017 var
-drwxrwxr-x   3 chris chris 4.0K Oct 11  2017 x86_64-conda_cos6-linux-gnu
+drwxrwxr-x   2 josh josh  12K Oct 11  2017 bin
+drwxrwxr-x   2 josh josh 4.0K Oct 11  2017 compiler_compat
+drwxrwxr-x   2 josh josh  20K Oct 11  2017 conda-meta
+drwxrwxr-x   3 josh josh 4.0K Oct 11  2017 doc
+drwxrwxr-x   7 josh josh 4.0K Oct 11  2017 etc
+drwxrwxr-x  31 josh josh  12K Oct 11  2017 include
+drwxrwxr-x  22 josh josh  36K Oct 11  2017 lib
+drwxrwxr-x   4 josh josh 4.0K Oct 11  2017 libexec
+-rw-r--r--   1 josh josh 5.3K Sep 24  2017 LICENSE.txt
+drwxrwxr-x  97 josh josh 4.0K Oct 11  2017 mkspecs
+drwxrwxr-x   2 josh josh 4.0K Oct 11  2017 phrasebooks
+drwxrwxr-x 244 josh josh  36K Oct 11  2017 pkgs
+drwxrwxr-x  16 josh josh 4.0K Oct 11  2017 plugins
+drwxrwxr-x  14 josh josh 4.0K Oct 11  2017 qml
+drwxrwxr-x  29 josh josh 4.0K Oct 11  2017 share
+drwxrwxr-x   4 josh josh 4.0K Oct 11  2017 ssl
+drwxrwxr-x   2 josh josh  12K Oct 11  2017 translations
+drwxrwxr-x   3 josh josh 4.0K Oct 11  2017 var
+drwxrwxr-x   3 josh josh 4.0K Oct 11  2017 x86_64-conda_cos6-linux-gnu
 ```
 
 ## View Contents Of Directory Sorted By File Size
@@ -98,25 +98,25 @@ ls -lS
 {{< /highlight >}}
 ```
 total 188
-drwxrwxr-x  22 chris chris 36864 Oct 11  2017 lib
-drwxrwxr-x 244 chris chris 36864 Oct 11  2017 pkgs
-drwxrwxr-x   2 chris chris 20480 Oct 11  2017 conda-meta
-drwxrwxr-x   2 chris chris 12288 Oct 11  2017 bin
-drwxrwxr-x  31 chris chris 12288 Oct 11  2017 include
-drwxrwxr-x   2 chris chris 12288 Oct 11  2017 translations
--rw-r--r--   1 chris chris  5350 Sep 24  2017 LICENSE.txt
-drwxrwxr-x   2 chris chris  4096 Oct 11  2017 compiler_compat
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 doc
-drwxrwxr-x   7 chris chris  4096 Oct 11  2017 etc
-drwxrwxr-x   4 chris chris  4096 Oct 11  2017 libexec
-drwxrwxr-x  97 chris chris  4096 Oct 11  2017 mkspecs
-drwxrwxr-x   2 chris chris  4096 Oct 11  2017 phrasebooks
-drwxrwxr-x  16 chris chris  4096 Oct 11  2017 plugins
-drwxrwxr-x  14 chris chris  4096 Oct 11  2017 qml
-drwxrwxr-x  29 chris chris  4096 Oct 11  2017 share
-drwxrwxr-x   4 chris chris  4096 Oct 11  2017 ssl
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 var
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 x86_64-conda_cos6-linux-gnu
+drwxrwxr-x  22 josh josh 36864 Oct 11  2017 lib
+drwxrwxr-x 244 josh josh 36864 Oct 11  2017 pkgs
+drwxrwxr-x   2 josh josh 20480 Oct 11  2017 conda-meta
+drwxrwxr-x   2 josh josh 12288 Oct 11  2017 bin
+drwxrwxr-x  31 josh josh 12288 Oct 11  2017 include
+drwxrwxr-x   2 josh josh 12288 Oct 11  2017 translations
+-rw-r--r--   1 josh josh  5350 Sep 24  2017 LICENSE.txt
+drwxrwxr-x   2 josh josh  4096 Oct 11  2017 compiler_compat
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 doc
+drwxrwxr-x   7 josh josh  4096 Oct 11  2017 etc
+drwxrwxr-x   4 josh josh  4096 Oct 11  2017 libexec
+drwxrwxr-x  97 josh josh  4096 Oct 11  2017 mkspecs
+drwxrwxr-x   2 josh josh  4096 Oct 11  2017 phrasebooks
+drwxrwxr-x  16 josh josh  4096 Oct 11  2017 plugins
+drwxrwxr-x  14 josh josh  4096 Oct 11  2017 qml
+drwxrwxr-x  29 josh josh  4096 Oct 11  2017 share
+drwxrwxr-x   4 josh josh  4096 Oct 11  2017 ssl
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 var
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 x86_64-conda_cos6-linux-gnu
 ```
 
 ## View Contents Of Directory Sorted By Last Modified
@@ -126,25 +126,25 @@ ls -lt
 {{< /highlight >}}
 ```
 total 188
-drwxrwxr-x   2 chris chris 20480 Oct 11  2017 conda-meta
-drwxrwxr-x  22 chris chris 36864 Oct 11  2017 lib
-drwxrwxr-x 244 chris chris 36864 Oct 11  2017 pkgs
-drwxrwxr-x   2 chris chris 12288 Oct 11  2017 bin
-drwxrwxr-x   7 chris chris  4096 Oct 11  2017 etc
-drwxrwxr-x  29 chris chris  4096 Oct 11  2017 share
-drwxrwxr-x  31 chris chris 12288 Oct 11  2017 include
-drwxrwxr-x  16 chris chris  4096 Oct 11  2017 plugins
-drwxrwxr-x  97 chris chris  4096 Oct 11  2017 mkspecs
-drwxrwxr-x  14 chris chris  4096 Oct 11  2017 qml
-drwxrwxr-x   2 chris chris 12288 Oct 11  2017 translations
-drwxrwxr-x   2 chris chris  4096 Oct 11  2017 phrasebooks
-drwxrwxr-x   4 chris chris  4096 Oct 11  2017 libexec
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 doc
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 var
-drwxrwxr-x   4 chris chris  4096 Oct 11  2017 ssl
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 x86_64-conda_cos6-linux-gnu
-drwxrwxr-x   2 chris chris  4096 Oct 11  2017 compiler_compat
--rw-r--r--   1 chris chris  5350 Sep 24  2017 LICENSE.txt
+drwxrwxr-x   2 josh josh 20480 Oct 11  2017 conda-meta
+drwxrwxr-x  22 josh josh 36864 Oct 11  2017 lib
+drwxrwxr-x 244 josh josh 36864 Oct 11  2017 pkgs
+drwxrwxr-x   2 josh josh 12288 Oct 11  2017 bin
+drwxrwxr-x   7 josh josh  4096 Oct 11  2017 etc
+drwxrwxr-x  29 josh josh  4096 Oct 11  2017 share
+drwxrwxr-x  31 josh josh 12288 Oct 11  2017 include
+drwxrwxr-x  16 josh josh  4096 Oct 11  2017 plugins
+drwxrwxr-x  97 josh josh  4096 Oct 11  2017 mkspecs
+drwxrwxr-x  14 josh josh  4096 Oct 11  2017 qml
+drwxrwxr-x   2 josh josh 12288 Oct 11  2017 translations
+drwxrwxr-x   2 josh josh  4096 Oct 11  2017 phrasebooks
+drwxrwxr-x   4 josh josh  4096 Oct 11  2017 libexec
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 doc
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 var
+drwxrwxr-x   4 josh josh  4096 Oct 11  2017 ssl
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 x86_64-conda_cos6-linux-gnu
+drwxrwxr-x   2 josh josh  4096 Oct 11  2017 compiler_compat
+-rw-r--r--   1 josh josh  5350 Sep 24  2017 LICENSE.txt
 ```
 
 ## View Contents In Reverse Order
@@ -154,23 +154,23 @@ ls -ltr
 {{< /highlight >}}
 ```
 total 188
--rw-r--r--   1 chris chris  5350 Sep 24  2017 LICENSE.txt
-drwxrwxr-x   2 chris chris  4096 Oct 11  2017 compiler_compat
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 x86_64-conda_cos6-linux-gnu
-drwxrwxr-x   4 chris chris  4096 Oct 11  2017 ssl
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 var
-drwxrwxr-x   3 chris chris  4096 Oct 11  2017 doc
-drwxrwxr-x   4 chris chris  4096 Oct 11  2017 libexec
-drwxrwxr-x   2 chris chris  4096 Oct 11  2017 phrasebooks
-drwxrwxr-x   2 chris chris 12288 Oct 11  2017 translations
-drwxrwxr-x  14 chris chris  4096 Oct 11  2017 qml
-drwxrwxr-x  97 chris chris  4096 Oct 11  2017 mkspecs
-drwxrwxr-x  16 chris chris  4096 Oct 11  2017 plugins
-drwxrwxr-x  31 chris chris 12288 Oct 11  2017 include
-drwxrwxr-x  29 chris chris  4096 Oct 11  2017 share
-drwxrwxr-x   7 chris chris  4096 Oct 11  2017 etc
-drwxrwxr-x   2 chris chris 12288 Oct 11  2017 bin
-drwxrwxr-x 244 chris chris 36864 Oct 11  2017 pkgs
-drwxrwxr-x  22 chris chris 36864 Oct 11  2017 lib
-drwxrwxr-x   2 chris chris 20480 Oct 11  2017 conda-meta
+-rw-r--r--   1 josh josh  5350 Sep 24  2017 LICENSE.txt
+drwxrwxr-x   2 josh josh  4096 Oct 11  2017 compiler_compat
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 x86_64-conda_cos6-linux-gnu
+drwxrwxr-x   4 josh josh  4096 Oct 11  2017 ssl
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 var
+drwxrwxr-x   3 josh josh  4096 Oct 11  2017 doc
+drwxrwxr-x   4 josh josh  4096 Oct 11  2017 libexec
+drwxrwxr-x   2 josh josh  4096 Oct 11  2017 phrasebooks
+drwxrwxr-x   2 josh josh 12288 Oct 11  2017 translations
+drwxrwxr-x  14 josh josh  4096 Oct 11  2017 qml
+drwxrwxr-x  97 josh josh  4096 Oct 11  2017 mkspecs
+drwxrwxr-x  16 josh josh  4096 Oct 11  2017 plugins
+drwxrwxr-x  31 josh josh 12288 Oct 11  2017 include
+drwxrwxr-x  29 josh josh  4096 Oct 11  2017 share
+drwxrwxr-x   7 josh josh  4096 Oct 11  2017 etc
+drwxrwxr-x   2 josh josh 12288 Oct 11  2017 bin
+drwxrwxr-x 244 josh josh 36864 Oct 11  2017 pkgs
+drwxrwxr-x  22 josh josh 36864 Oct 11  2017 lib
+drwxrwxr-x   2 josh josh 20480 Oct 11  2017 conda-meta
 ```

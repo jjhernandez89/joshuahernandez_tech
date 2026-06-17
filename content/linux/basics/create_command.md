@@ -1,4 +1,4 @@
----
+﻿---
 title: "Create Command"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -43,13 +43,13 @@ ls -l
 {{< /highlight >}}
 ```
 total 12
--rw-rw-r-- 1 chris chris    0 Jul 25 16:43 config.txt
--rw-rw-r-- 1 chris chris    0 Jul 25 16:43 data.csv
-drwxrwxr-x 2 chris chris 4096 Jul 25 16:31 example_directory
--rw-rw-r-- 1 chris chris    0 Jul 25 16:31 example_file.txt
--rw-rw-r-- 1 chris chris    0 Jul 25 16:43 readme.md
-drwxrwxr-x 2 chris chris 4096 Jul 25 16:43 sales_data
-drwxrwxr-x 2 chris chris 4096 Jul 25 16:43 scripts
+-rw-rw-r-- 1 josh josh    0 Jul 25 16:43 config.txt
+-rw-rw-r-- 1 josh josh    0 Jul 25 16:43 data.csv
+drwxrwxr-x 2 josh josh 4096 Jul 25 16:31 example_directory
+-rw-rw-r-- 1 josh josh    0 Jul 25 16:31 example_file.txt
+-rw-rw-r-- 1 josh josh    0 Jul 25 16:43 readme.md
+drwxrwxr-x 2 josh josh 4096 Jul 25 16:43 sales_data
+drwxrwxr-x 2 josh josh 4096 Jul 25 16:43 scripts
 ```
 
 ## Delete Custom Command

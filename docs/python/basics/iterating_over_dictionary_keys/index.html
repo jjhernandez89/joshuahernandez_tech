@@ -125,8 +125,8 @@ MathJax.Hub.Config({
             <span class="s1">&#39;Steven Johnson&#39;</span><span class="p">:</span> <span class="s1">&#39;Blue Army&#39;</span><span class="p">,</span>
             <span class="s1">&#39;Jessica Billars&#39;</span><span class="p">:</span> <span class="s1">&#39;Green Army&#39;</span><span class="p">,</span>
             <span class="s1">&#39;Sodoni Dogla&#39;</span><span class="p">:</span> <span class="s1">&#39;Purple Army&#39;</span><span class="p">,</span>
-            <span class="s1">&#39;Chris Jefferson&#39;</span><span class="p">:</span> <span class="s1">&#39;Orange Army&#39;</span><span class="p">}</span></code></pre></div><div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="n">Officers</span></code></pre></div>
-<pre><code>{'Chris Jefferson': 'Orange Army',
+            <span class="s1">&#39;Josh Jefferson&#39;</span><span class="p">:</span> <span class="s1">&#39;Orange Army&#39;</span><span class="p">}</span></code></pre></div><div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="n">Officers</span></code></pre></div>
+<pre><code>{'Josh Jefferson': 'Orange Army',
  'Jessica Billars': 'Green Army',
  'Michael Mulligan': 'Red Army',
  'Sodoni Dogla': 'Purple Army',
@@ -134,15 +134,15 @@ MathJax.Hub.Config({
 </code></pre>
 
 <h2 id="use-dictionary-comprehension">Use Dictionary Comprehension</h2>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="c1"># Display all dictionary entries where the key doesn&#39;t start with &#39;Chris&#39;</span>
-<span class="p">{</span><span class="n">keys</span> <span class="p">:</span> <span class="n">Officers</span><span class="p">[</span><span class="n">keys</span><span class="p">]</span> <span class="k">for</span> <span class="n">keys</span> <span class="ow">in</span> <span class="n">Officers</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">keys</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">&#39;Chris&#39;</span><span class="p">)}</span></code></pre></div>
+<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="c1"># Display all dictionary entries where the key doesn&#39;t start with &#39;Josh&#39;</span>
+<span class="p">{</span><span class="n">keys</span> <span class="p">:</span> <span class="n">Officers</span><span class="p">[</span><span class="n">keys</span><span class="p">]</span> <span class="k">for</span> <span class="n">keys</span> <span class="ow">in</span> <span class="n">Officers</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">keys</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">&#39;Josh&#39;</span><span class="p">)}</span></code></pre></div>
 <pre><code>{'Jessica Billars': 'Green Army',
  'Michael Mulligan': 'Red Army',
  'Sodoni Dogla': 'Purple Army',
  'Steven Johnson': 'Blue Army'}
 </code></pre>
 
-<p>Notice that the entry for &lsquo;Chris Jefferson&rsquo; is not returned.</p>
+<p>Notice that the entry for &lsquo;Josh Jefferson&rsquo; is not returned.</p>
 
 </div>
 

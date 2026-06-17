@@ -1,4 +1,4 @@
----
+﻿---
 title: "Create Environment Variable"
 author: "Joshua Hernandez"
 date: 2026-06-16T00:00:00-01:00
@@ -24,7 +24,7 @@ tail ~/.bashrc
 fi
 
 # added by Anaconda3 installer
-export PATH="/home/chris/anaconda3/bin:$PATH"
+export PATH="/home/josh/anaconda3/bin:$PATH"
 
 alias lcl='ls -l'
 ```
@@ -46,7 +46,7 @@ tail ~/.bashrc
 fi
 
 # added by Anaconda3 installer
-export PATH="/home/chris/anaconda3/bin:$PATH"
+export PATH="/home/josh/anaconda3/bin:$PATH"
 
 alias lcl='ls -l'
 APIKEY="cH4ris_1s_c000l"
