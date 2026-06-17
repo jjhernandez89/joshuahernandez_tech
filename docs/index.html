@@ -569,7 +569,7 @@ function renderCategory(main) {
   `;
   cat.subs.forEach(sub => {
     const links = sub.tutorials
-      .map(t => `<a class="tutorial-link" href="${tutUrl(cat.id, sub.id, t)}" target="_blank" rel="noopener">${slugToTitle(t)}</a>`)
+      .map(t => `<a class="tutorial-link" href="${tutUrl(cat.id, sub.id, t)}">${slugToTitle(t)}</a>`)
       .join('');
     html += `
       <div class="subcategory-section">
@@ -610,7 +610,7 @@ function renderSearch(main) {
   `;
   results.forEach(({ cat, sub, matches }) => {
     const links = matches
-      .map(t => `<a class="tutorial-link" href="${tutUrl(cat.id, sub.id, t)}" target="_blank" rel="noopener">${slugToTitle(t)}</a>`)
+      .map(t => `<a class="tutorial-link" href="${tutUrl(cat.id, sub.id, t)}">${slugToTitle(t)}</a>`)
       .join('');
     html += `
       <div class="search-group">
